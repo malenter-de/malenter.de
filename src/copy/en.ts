@@ -48,7 +48,7 @@ export const en: Copy = {
 			{
 				label: "Budget",
 				title: "Open budget",
-				text: "The municipality's income and spending across every budget year: searchable, as charts and with an explanation of where the money goes.",
+				text: "On haushalt.malenter.de: the municipality's income and spending across every budget year, clearly presented, as charts and with an explanation of where the money goes. Every figure also as open data, to download and through a modern API.",
 			},
 			{
 				label: "Council",
@@ -74,8 +74,8 @@ export const en: Copy = {
 		},
 		data: {
 			label: "Environment & open data",
-			title: "Data from the region, explained",
-			text: "Lake water levels, drinking water analyses and further open data from the region in one place. For every dataset: where it comes from, what it measures and how to read it. A number without context helps no one.",
+			title: "Environmental data from the region, explained",
+			text: "On umwelt.malenter.de: waters and lake levels, drinking water, biodiversity, climate and whatever else matters here locally. An open data portal with an API and downloads, and at the same time a clear and attractive presentation: where each dataset comes from, what it measures and how to read it. A number without context helps no one.",
 			imageAlt: "A kingfisher perched on a reed stem in front of a snow-covered jetty by the water",
 		},
 	},
@@ -96,7 +96,7 @@ export const en: Copy = {
 			},
 			{
 				title: "Open source and open data",
-				text: "All of the code is free software on GitHub. The prepared data is open to download and reuse, by other municipalities too.",
+				text: "All of the code is free software on GitHub. The prepared data comes as downloads and through modern, documented APIs, free to reuse, by other municipalities, by research and in applications of your own.",
 			},
 			{
 				title: "Free of charge, no adverts",

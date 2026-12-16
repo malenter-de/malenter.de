@@ -47,7 +47,7 @@ export const de = {
 			{
 				label: "Haushalt",
 				title: "Offener Haushalt",
-				text: "Einnahmen und Ausgaben der Gemeinde über alle Haushaltsjahre: durchsuchbar, als Grafik und mit Erläuterung, wohin das Geld fließt.",
+				text: "Auf haushalt.malenter.de: Einnahmen und Ausgaben der Gemeinde über alle Haushaltsjahre, verständlich aufbereitet, als Grafik und mit Erläuterung, wohin das Geld fließt. Alle Zahlen auch als offene Daten, zum Herunterladen und über eine moderne Schnittstelle (API).",
 			},
 			{
 				label: "Rat",
@@ -73,8 +73,8 @@ export const de = {
 		},
 		data: {
 			label: "Umwelt & offene Daten",
-			title: "Daten aus der Region, mit Erklärung",
-			text: "Seewasserstände, Trinkwasseranalysen und weitere offene Daten aus der Region an einem Ort. Zu jedem Datensatz: woher er kommt, was er misst und wie man ihn einordnet. Denn eine Zahl ohne Zusammenhang hilft niemandem.",
+			title: "Umweltdaten aus der Region, mit Erklärung",
+			text: "Auf umwelt.malenter.de: Gewässer und Seewasserstände, Trinkwasser, Biodiversität, Klima und alles weitere, was hier vor Ort zählt. Ein offenes Datenportal mit Schnittstelle (API) und Downloads, und zugleich schön und verständlich aufbereitet: woher jeder Datensatz kommt, was er misst und wie man ihn einordnet. Denn eine Zahl ohne Zusammenhang hilft niemandem.",
 			imageAlt: "Ein Eisvogel sitzt auf einem Schilfhalm vor einem verschneiten Steg am Wasser",
 		},
 	},
@@ -95,7 +95,7 @@ export const de = {
 			},
 			{
 				title: "Open Source und Open Data",
-				text: "Der gesamte Code ist freie Software auf GitHub. Die aufbereiteten Daten stehen offen zum Herunterladen und Weiterverwenden bereit, auch für andere Gemeinden.",
+				text: "Der gesamte Code ist freie Software auf GitHub. Die aufbereiteten Daten gibt es als Download und über moderne, dokumentierte Schnittstellen (APIs), frei zum Weiterverwenden, auch für andere Gemeinden, für Forschung und für eigene Anwendungen.",
 			},
 			{
 				title: "Kostenlos und werbefrei",
