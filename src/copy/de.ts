@@ -20,6 +20,7 @@ export const de = {
 		idea: { id: "idee", label: "Die Idee" },
 		plans: { id: "vorhaben", label: "Was entsteht" },
 		principles: { id: "grundsaetze", label: "Grundsätze" },
+		cooperation: { id: "zusammenarbeit", label: "Zusammenarbeit" },
 	},
 	hero: {
 		status: "Im Aufbau",
@@ -97,6 +98,42 @@ export const de = {
 			text: "Ob Code, Daten, Texte, Ideen oder ein gefundener Fehler: Beiträge sind auf GitHub willkommen.",
 			cta: "Auf GitHub mitwirken",
 		},
+	},
+	cooperation: {
+		statement: "Eine Lücke schließen – und dann Platz machen.",
+		paragraphs: [
+			"Malenter gibt es, weil heute eine Lücke besteht: Der Haushalt erscheint nur als PDF, Beschlüsse stecken im Ratsinformationssystem, Daten stehen ohne Erklärung im Netz. Eine PDF-Datei ist für Bürgerinnen und Bürger mühsam zu lesen und für Computer kaum auszuwerten.",
+			"Jeder Teil der Plattform ist deshalb als Übergang gedacht. Sobald die Gemeinde oder ein anderer öffentlicher Träger etwas selbst offen, maschinenlesbar und verständlich anbietet, verweisen wir dorthin und stellen unseren Teil ein. Das wäre für uns der größte Erfolg.",
+		],
+		offer: {
+			title: "Offen für Zusammenarbeit",
+			text: "Mit der Gemeinde Malente, dem Kreis Ostholstein und anderen öffentlichen Trägern arbeiten wir gern zusammen. Wir helfen dabei, Ideen, Code und Daten aus malenter.de in öffentliche digitale Angebote zu übernehmen. Die offenen Lizenzen machen das ohne Hürden möglich.",
+		},
+	},
+	openly: {
+		title: "Offen gelegt: wo und wie wir arbeiten",
+		items: [
+			{
+				term: "Website",
+				text: "Statische Seiten, gebaut mit Astro, gehostet bei ALL-INKL.COM in Deutschland.",
+			},
+			{
+				term: "Domain und DNS",
+				text: "Bei der Hetzner Online GmbH in Deutschland.",
+			},
+			{
+				term: "Interaktive Teile",
+				text: "Geplant auf einem eigenen Server bei Hetzner in Helsinki (Finnland, EU).",
+			},
+			{
+				term: "Entwicklung",
+				text: "Öffentlich auf GitHub: jede Änderung ist dort nachvollziehbar. Code unter AGPL-3.0, Texte und Daten unter CC BY 4.0.",
+			},
+			{
+				term: "Besucherdaten",
+				text: "Keine Cookies, kein Tracking, keine Inhalte von Dritten. Details in der Datenschutzerklärung.",
+			},
+		],
 	},
 	footer: {
 		note: "Malenter ist ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",

@@ -21,6 +21,7 @@ export const en: Copy = {
 		idea: { id: "idea", label: "The idea" },
 		plans: { id: "plans", label: "What is coming" },
 		principles: { id: "principles", label: "Principles" },
+		cooperation: { id: "cooperation", label: "Cooperation" },
 	},
 	hero: {
 		status: "In the making",
@@ -98,6 +99,42 @@ export const en: Copy = {
 			text: "Code, data, texts, ideas or a bug you found: contributions are welcome on GitHub.",
 			cta: "Contribute on GitHub",
 		},
+	},
+	cooperation: {
+		statement: "Closing a gap – and then making way.",
+		paragraphs: [
+			"Malenter exists because there is a gap today: the budget is published only as a PDF, decisions sit in the council information system, data is online without explanation. A PDF is tedious for residents to read and next to useless for computers to process.",
+			"Every part of the platform is therefore meant as a bridge. As soon as the municipality or another public body offers something itself, openly, machine-readably and clearly explained, we link to it and retire our part. That would be our greatest success.",
+		],
+		offer: {
+			title: "Open to cooperation",
+			text: "We are glad to work with the municipality of Malente, the district of Ostholstein and other public bodies, and we help to carry ideas, code and data from malenter.de over into public digital services. The open licences make that possible without obstacles.",
+		},
+	},
+	openly: {
+		title: "In the open: where and how we work",
+		items: [
+			{
+				term: "Website",
+				text: "Static pages built with Astro, hosted by ALL-INKL.COM in Germany.",
+			},
+			{
+				term: "Domain and DNS",
+				text: "With Hetzner Online GmbH in Germany.",
+			},
+			{
+				term: "Interactive parts",
+				text: "Planned on a server of our own at Hetzner in Helsinki (Finland, EU).",
+			},
+			{
+				term: "Development",
+				text: "In public on GitHub, where every change can be traced. Code under AGPL-3.0, texts and data under CC BY 4.0.",
+			},
+			{
+				term: "Visitor data",
+				text: "No cookies, no tracking, no third-party content. Details in the privacy statement.",
+			},
+		],
 	},
 	footer: {
 		note: "Malenter is an independent, non-profit open-source project in the making. It is not a service of the municipality of Malente.",

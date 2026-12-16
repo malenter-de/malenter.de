@@ -41,7 +41,7 @@ const { description = t.meta.description } = Astro.props;
 const fullTitle = title ? `${title} – ${site.name}` : t.meta.title;
 const home = routes.home[locale];
 
-const menu = [t.sections.idea, t.sections.plans, t.sections.principles].map((section) => ({
+const menu = [t.sections.idea, t.sections.plans, t.sections.principles, t.sections.cooperation].map((section) => ({
 	href: `${home}#${section.id}`,
 	label: section.label,
 }));

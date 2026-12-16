@@ -18,6 +18,16 @@ ${t.footer.note}
 
 ${t.principles.lede} ${site.github}
 
+## ${t.cooperation.statement}
+
+${t.cooperation.paragraphs.join("\n\n")}
+
+${t.cooperation.offer.text}
+
+## ${t.openly.title}
+
+${t.openly.items.map((item) => `- ${item.term}: ${item.text}`).join("\n")}
+
 ${t.footer.imprint}: ${site.owner}, ${site.street}, ${site.zip} ${site.city}, ${site.email}
 
 ## ${t.sections.plans.label} (${t.plans.planned})
