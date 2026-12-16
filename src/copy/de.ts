@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau: Haushalt, Ratssitzungen, Termine und Umweltdaten aus Malente – an einem Ort, kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau: Haushalt, Ratssitzungen, Termine, Bürgerbeteiligung und Umweltdaten aus Malente – an einem Ort, kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -40,7 +40,7 @@ export const de = {
 		imageAlt: "Verschneite Häuser und Gärten zwischen zwei Seen, aus der Luft im Winter",
 	},
 	plans: {
-		statement: "Fünf Dinge, an einem Ort.",
+		statement: "Sechs Dinge, an einem Ort.",
 		lede: "Die Seite wächst Schritt für Schritt. Das ist der Plan:",
 		planned: "geplant",
 		items: [
@@ -65,6 +65,12 @@ export const de = {
 				text: "Beiträge aus Fraktionen, Gemeindevertretung und Bürgerschaft im Blog-Format, nebeneinander und für alle Seiten offen.",
 			},
 		],
+		participation: {
+			label: "Mitbestimmen",
+			title: "Meinungen und Unterschriften sammeln",
+			text: "Eine Plattform für direkte Demokratie im Ort: Zu einzelnen Themen gibt es ausführliche Informationen mit Quellen und den Argumenten aller Seiten, und dazu werden Meinungen und Unterschriften gesammelt.",
+			note: "Entschieden wird nicht auf malenter.de, sondern weiter in der Gemeindevertretung oder per Bürgerentscheid. Die Plattform macht sichtbar, was die Menschen im Ort bewegt, und gibt Anliegen Gewicht.",
+		},
 		data: {
 			label: "Umwelt & offene Daten",
 			title: "Daten aus der Region, mit Erklärung",

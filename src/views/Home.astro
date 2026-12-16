@@ -89,10 +89,20 @@ const previewUrl = new URL(preview.src, Astro.site);
 					<p class="tag">{t.plans.planned}</p>
 				</li>
 			))}
+			<li class="card card-feature arbo-surface">
+				<p class="card-meta">
+					<span class="mono">{String(t.plans.items.length + 1).padStart(2, "0")}</span>
+					<span>{t.plans.participation.label}</span>
+				</p>
+				<h3 class="display-md">{t.plans.participation.title}</h3>
+				<p>{t.plans.participation.text}</p>
+				<p class="feature-note">{t.plans.participation.note}</p>
+				<p class="tag">{t.plans.planned}</p>
+			</li>
 			<li class="card card-wide arbo-surface">
 				<div class="card-body">
 					<p class="card-meta">
-						<span class="mono">{String(t.plans.items.length + 1).padStart(2, "0")}</span>
+						<span class="mono">{String(t.plans.items.length + 2).padStart(2, "0")}</span>
 						<span>{t.plans.data.label}</span>
 					</p>
 					<h3 class="display-md">{t.plans.data.title}</h3>
@@ -291,6 +301,17 @@ const previewUrl = new URL(preview.src, Astro.site);
 .card .tag {
 	margin-top: auto;
 	color: var(--muted);
+}
+.card-feature {
+	grid-column: 1 / -1;
+	border-left: 3px solid var(--area);
+}
+.card-feature p {
+	max-width: 75ch;
+}
+.card .feature-note {
+	color: var(--ink);
+	font-weight: 500;
 }
 .card-wide {
 	grid-column: 1 / -1;

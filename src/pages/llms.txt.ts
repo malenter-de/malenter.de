@@ -10,7 +10,9 @@ import { routes } from "../i18n/routes";
 
 export const GET: APIRoute = ({ site: origin }) => {
 	const url = (path: string) => new URL(path, origin).href;
-	const plans = [...t.plans.items, t.plans.data].map((item) => `- ${item.title}: ${item.text}`).join("\n");
+	const plans = [...t.plans.items, t.plans.participation, t.plans.data]
+		.map((item) => `- ${item.title}: ${item.text}`)
+		.join("\n");
 
 	const text = `# ${site.name} – ${t.tagline}
 

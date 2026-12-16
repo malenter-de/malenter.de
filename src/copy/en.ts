@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates and environmental data of Malente – in one place, free of charge and clearly explained.",
+			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates, public participation and environmental data of Malente – in one place, free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -41,7 +41,7 @@ export const en: Copy = {
 		imageAlt: "Snow-covered houses and gardens between two lakes, seen from the air in winter",
 	},
 	plans: {
-		statement: "Five things, in one place.",
+		statement: "Six things, in one place.",
 		lede: "The site grows step by step. This is the plan:",
 		planned: "planned",
 		items: [
@@ -66,6 +66,12 @@ export const en: Copy = {
 				text: "Contributions from the parties, the council and residents in a blog format, side by side and open to every side.",
 			},
 		],
+		participation: {
+			label: "Have a say",
+			title: "Collecting opinions and signatures",
+			text: "A platform for direct democracy in the village: for single topics there is thorough information with sources and the arguments of every side, and opinions and signatures are collected.",
+			note: "Nothing is decided on malenter.de; decisions stay with the municipal council or a local referendum. The platform shows what moves people locally and gives their concerns weight.",
+		},
 		data: {
 			label: "Environment & open data",
 			title: "Data from the region, explained",
