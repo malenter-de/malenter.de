@@ -5,7 +5,7 @@
 > repository (`AGENTS.md`, "The platform"); this file is where the idea
 > waits until then.
 
-## Two portals, one shape
+## Three portals, one shape
 
 | Portal | Holds |
 |---|---|
@@ -23,30 +23,20 @@ All three are the same kind of thing, and are built alike:
 
 The data is CC BY 4.0, the code AGPL-3.0 (the landing page's `README.md`).
 
-## Modern APIs from the start
+## Interfaces
 
-Easy to query is the point, for residents' tools, for research, for
-other municipalities and for the municipality itself. Starting points,
-to be decided when a portal is built:
+What the portals share (the data store, the APIs, the standards, the
+files, MCP for AI agents, versions, how sources are added) is proposed
+once for the whole platform in
+[platform-architecture.md](platform-architecture.md). What is particular
+to a portal stays here:
 
-- **REST with JSON, described by an OpenAPI document**, from which the
-  reference pages and client code are generated. Filtering, paging and
-  stable identifiers per dataset and per record.
-- **Files** beside the API, for whoever wants everything at once: CSV for
-  everyone, Parquet for analysis, GeoJSON for anything with a place.
-- **Standards where they exist**, so that existing tools work without
-  adapters:
-  - time series from measuring stations (lake levels, weather):
-    **OGC SensorThings API**;
-  - geodata (sampling points, protected areas, habitats):
-    **OGC API – Features**;
-  - the catalogue of all datasets: **DCAT-AP.de** metadata, so the
-    datasets can also be listed on GovData and the open data portal of
-    Schleswig-Holstein.
-- **Versioned:** a dataset keeps its earlier states; a correction is a
-  new version, not a silent overwrite.
 - **No sign-up for reading.** A key only if abuse ever forces rate
   limits.
+- **Formats per portal:** the budget as tables (CSV, Parquet); the
+  environment with places (GeoParquet, GeoJSON, OGC API - Features) and,
+  for measurements the platform makes itself, OGC SensorThings; the
+  elections as tables per polling district, joined to its area.
 
 ## Where it runs
 

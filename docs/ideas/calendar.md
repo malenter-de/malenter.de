@@ -4,6 +4,8 @@
 > application of its own, on its own subdomain and in its own repository
 > (`AGENTS.md`, "The platform"); this file is where the idea waits until
 > then.
+> Where its dates are stored and how they go out is part of the
+> platform proposal, [platform-architecture.md](platform-architecture.md).
 
 ## What it is for
 
