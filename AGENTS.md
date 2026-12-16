@@ -95,10 +95,16 @@ its language in its first comment. The gate refuses German elsewhere.
 ## The platform: one application per subdomain
 
 This repository is the landing page at `malenter.de` and nothing else.
-Every application of the platform (the budget, the council meetings, the
-calendar, participation, open data) runs under a subdomain of its own,
-`haushalt.malenter.de` and so on, from a repository of its own, on sapling
-at Hetzner (zone in `~/code/infra/hetzner_cloud`).
+Everything behind it lives in `~/code/apps/malenter_platform`, a
+monorepo from `copier_repo`: the project's vision, roadmap, architecture
+and ideas, the data platform, and one package per application (the
+budget, the council meetings, the calendar, elections, environment).
+Each application runs under a subdomain of its own,
+`haushalt.malenter.de` and so on, on sapling at Hetzner (zone in
+`~/code/infra/hetzner_cloud`). An idea for a new part goes there, not
+here. **Why:** this site's template owns the root of its repository and
+deploys to All-Inkl, so it cannot share a repository with the platform
+(the platform's `ARCHITECTURE.md`, "Repository layout").
 
 - **An application that processes personal data has a privacy statement
   of its own**, served on its subdomain and covering what it collects,
