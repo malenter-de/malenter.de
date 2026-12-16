@@ -79,6 +79,13 @@ export const en: Copy = {
 			imageAlt: "A kingfisher perched on a reed stem in front of a snow-covered jetty by the water",
 		},
 	},
+	suggest: {
+		title: "What are you missing?",
+		text: "Looking for information about Malente and cannot find it? Data that exists only as a PDF, on paper or not publicly at all? Or an idea for what malenter.de should offer next? Write to us. Your suggestions help decide what comes next.",
+		mail: "Suggest by e-mail",
+		mailSubject: "Suggestion for malenter.de",
+		issue: "Suggest on GitHub",
+	},
 	principles: {
 		statement: "Transparent, open, free of charge.",
 		lede: "Malenter is an open-source project: the code is public on GitHub, and the prepared data is open data. Anyone can see how it is made, and help build it.",

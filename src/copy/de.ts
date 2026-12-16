@@ -78,6 +78,13 @@ export const de = {
 			imageAlt: "Ein Eisvogel sitzt auf einem Schilfhalm vor einem verschneiten Steg am Wasser",
 		},
 	},
+	suggest: {
+		title: "Was fehlt Ihnen?",
+		text: "Sie suchen eine Information über Malente und finden sie nicht? Daten liegen nur als PDF, auf Papier oder gar nicht öffentlich vor? Oder Sie haben eine Idee, was auf malenter.de noch entstehen sollte? Schreiben Sie uns. Ihre Hinweise bestimmen mit, was als Nächstes kommt.",
+		mail: "Vorschlag per E-Mail",
+		mailSubject: "Vorschlag für malenter.de",
+		issue: "Vorschlag auf GitHub",
+	},
 	principles: {
 		statement: "Transparent, offen, kostenlos.",
 		lede: "Malenter ist ein Open-Source-Projekt: Der Code liegt offen auf GitHub, die aufbereiteten Daten sind Open Data. Jede und jeder kann nachsehen, wie es gemacht ist, und mitbauen.",
