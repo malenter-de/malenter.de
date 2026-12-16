@@ -57,7 +57,7 @@ export const de = {
 			{
 				label: "Kalender",
 				title: "Malenter Kalender",
-				text: "Sitzungen, Veranstaltungen und Fristen im Ort in einem Kalender, auch zum Abonnieren auf dem eigenen Telefon.",
+				text: "Sitzungen, Veranstaltungen und Fristen aus Malente und den Dörfern in einem Kalender. Wir sammeln Termine aus öffentlichen Quellen, eine KI schlägt sie vor, und ein Mensch prüft jeden Eintrag, bevor er erscheint. Zum Abonnieren auf dem eigenen Telefon: getrennt nach Politik und Rathaus, nach Veranstaltungen und für jedes Dorf.",
 			},
 			{
 				label: "Stimmen",
@@ -137,6 +137,10 @@ export const de = {
 			{
 				term: "Interaktive Teile",
 				text: "Geplant auf einem eigenen Server bei Hetzner in Helsinki (Finnland, EU).",
+			},
+			{
+				term: "Künstliche Intelligenz",
+				text: "Wo eine KI hilft, etwa beim Vorschlagen von Terminen, prüft ein Mensch das Ergebnis, bevor es erscheint. Wir sagen dazu, wo KI im Einsatz ist.",
 			},
 			{
 				term: "Entwicklung",

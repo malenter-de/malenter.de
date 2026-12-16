@@ -58,7 +58,7 @@ export const en: Copy = {
 			{
 				label: "Calendar",
 				title: "Malenter calendar",
-				text: "Meetings, events and deadlines in one calendar, which you can also subscribe to on your phone.",
+				text: "Meetings, events and deadlines from Malente and its villages in one calendar. We gather dates from public sources, an AI suggests them, and a person checks every entry before it appears. To subscribe to on your phone: separately for politics and the town hall, for events, and for each village.",
 			},
 			{
 				label: "Voices",
@@ -138,6 +138,10 @@ export const en: Copy = {
 			{
 				term: "Interactive parts",
 				text: "Planned on a server of our own at Hetzner in Helsinki (Finland, EU).",
+			},
+			{
+				term: "Artificial intelligence",
+				text: "Where an AI helps, for instance in suggesting dates, a person checks the result before it appears. We say where AI is in use.",
 			},
 			{
 				term: "Development",
