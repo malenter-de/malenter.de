@@ -95,6 +95,8 @@ const menu = [t.sections.idea, t.sections.plans, t.sections.principles].map((sec
 				<section class="foot-imprint" aria-labelledby="imprint">
 					<h2 id="imprint">{t.footer.imprint}</h2>
 					<p>{t.footer.responsible}: {site.owner}, {site.street}, {site.zip} {site.city}</p>
+					<p>{t.footer.email}: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+					<p><a href={routes.privacy[locale]}>{t.footer.privacy}</a></p>
 					<p><a href={site.github}>{t.footer.source}</a></p>
 					<p>{t.footer.license}</p>
 				</section>

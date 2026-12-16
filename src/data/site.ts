@@ -12,4 +12,6 @@ export const site = {
 	street: "Lindenweg 4",
 	zip: "23714",
 	city: "Timmdorf",
+	// A forward at All-Inkl to Kyell's own address (all_inkl, mailforwards.yml)
+	email: "malenter@kyelljensen.de",
 } as const;

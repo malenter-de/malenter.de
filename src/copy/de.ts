@@ -103,6 +103,8 @@ export const de = {
 		status: "Stand: Dezember 2026 · die Seite wird gerade gebaut",
 		imprint: "Impressum",
 		responsible: "Verantwortlich",
+		privacy: "Datenschutz",
+		email: "E-Mail",
 		license: "Code: AGPL-3.0 · Texte und Daten: CC BY 4.0",
 		source: "Quellcode auf GitHub",
 	},

@@ -119,15 +119,16 @@ Kyell's decision (2026-12-16). The project is free and open source: the
 repository is public on GitHub, contributions come through it, the code
 is AGPL-3.0-or-later (`LICENSE`), texts and data are CC BY 4.0
 (`LICENSE-CC-BY-4.0`), and the photos are Kyell's, under neither
-(Kyell, 2026-12-16). Open
-before the address is announced:
+(Kyell, 2026-12-16).
 
-- A way to reach the person responsible quickly, which the legal notice
-  owes beside the postal address: an e-mail address (approved in
-  `package.json`) or a contact form. `malenter.de` has no mailbox yet.
-- A privacy statement: the stored theme choice, the server's logs.
-- The webspace: the KAS host `malenter.de` and the FTP user
-  `deploy-malenter` exist (`~/code/infra/all_inkl`); the deploy secrets
-  go into this repository's GitHub settings
-  ([deploy.md](docs/development/deploy.md)), and Let's Encrypt is switched
-  on in the KAS panel.
+- **Contact:** `malenter@kyelljensen.de`, a forward at All-Inkl to Kyell's
+  own address (`~/code/infra/all_inkl`, `mailforwards.yml`), so
+  `malenter.de` needs no mailbox and keeps its zone at Hetzner.
+- **Privacy statement:** `src/pages/datenschutz.astro`, with its English
+  version. It names All-Inkl (hosting, logs, mail), Hetzner (DNS), the
+  stored theme choice and the links to GitHub. Anything that later
+  collects data (a form, a map, an embed, an analytics tool) changes it
+  in the same commit.
+- **Deploy:** the KAS host `malenter.de` and the FTP user
+  `deploy-malenter` (login `f0197d9e`); the three `FTP_*` secrets are set
+  in the GitHub repository ([deploy.md](docs/development/deploy.md)).

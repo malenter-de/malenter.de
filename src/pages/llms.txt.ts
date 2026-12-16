@@ -20,7 +20,7 @@ ${t.footer.note}
 
 ${t.principles.lede} ${site.github}
 
-${t.footer.imprint}: ${site.owner}, ${site.street}, ${site.zip} ${site.city}
+${t.footer.imprint}: ${site.owner}, ${site.street}, ${site.zip} ${site.city}, ${site.email}
 
 ## ${t.sections.plans.label} (${t.plans.planned})
 
@@ -29,6 +29,7 @@ ${plans}
 ## Seiten
 
 - [Startseite](${url(routes.home.de)})
+- [Datenschutz](${url(routes.privacy.de)})
 - [English version of this text](${url(`${routes.home.en}llms.txt`)})
 `;
 

@@ -1,0 +1,84 @@
+---
+// English: the privacy statement, from src/pages/datenschutz.astro. It says
+// what the German says and nothing more; the German version is binding.
+import { site } from "../../data/site";
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout locale="en" page="privacy" title="Privacy" description="Privacy statement for malenter.de.">
+	<h1>Privacy statement</h1>
+
+	<p>
+		Malenter is a static website: there are no user accounts, no forms, no comments, no cookies and no tracking. We do
+		not ask you for any personal data. All that is processed is what is technically needed to deliver the site, and what
+		you send us yourself by e-mail.
+	</p>
+
+	<h2>1. Controller</h2>
+	<p>
+		{site.owner}<br>
+		{site.street}, {site.zip} {site.city}, Germany<br>
+		E-mail: <a href={`mailto:${site.email}`}>{site.email}</a>
+	</p>
+
+	<h2>2. Hosting and server log files</h2>
+	<p>
+		The website is hosted on the servers of ALL-INKL.COM – Neue Medien Münnich, owner René Münnich, Hauptstraße 68,
+		02742 Friedersdorf, Germany. A data processing agreement under Art. 28 GDPR is in place with the provider.
+	</p>
+	<p>
+		With every request the server records technically necessary details in log files: your device's IP address, date and
+		time, the address requested, the amount of data transferred, the page visited before (referrer), and browser and
+		operating system. This serves to deliver the site and to keep the server secure, for instance against attacks. The
+		legal basis is our legitimate interest in secure and reliable operation (Art. 6(1)(f) GDPR). The log files are kept
+		only as long as these purposes require, and are neither combined with other data nor analysed.
+	</p>
+
+	<h2>3. Domain and DNS</h2>
+	<p>
+		The name servers of Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Germany, resolve the domain
+		malenter.de. When your device looks up the site's address, it is usually your internet provider's DNS server that
+		asks Hetzner; Hetzner sees that server's IP address, normally not yours. The legal basis is Art. 6(1)(f) GDPR.
+	</p>
+
+	<h2>4. No cookies, no third-party content</h2>
+	<p>
+		The site sets no cookies and uses no analytics or advertising services. Fonts, images and scripts come from the
+		site's own server only; no connection to any other provider is made when you visit.
+	</p>
+
+	<h2>5. Light and dark mode</h2>
+	<p>
+		If you switch between the light and dark view with the button at the top of the page, your browser stores this
+		choice locally in <code>localStorage</code> under the key <code>theme</code>. It never leaves your device and is not
+		sent to us. It is strictly necessary for the display you asked for (Section 25(2) no. 2 TDDDG). You can delete it at
+		any time in your browser's settings.
+	</p>
+
+	<h2>6. Links to GitHub</h2>
+	<p>
+		The project's source code is hosted on GitHub (GitHub, Inc., USA). Only when you follow a link there do you leave
+		this site; GitHub's privacy statement then applies. Visiting this site alone sends no data to GitHub.
+	</p>
+
+	<h2>7. Contact by e-mail</h2>
+	<p>
+		If you write to us, we process your address and the content of your message to answer your enquiry (Art. 6(1)(f)
+		GDPR, or Art. 6(1)(b) GDPR for enquiries about a contract). The e-mail passes through the mail servers of
+		ALL-INKL.COM. We do not pass your details on, and we delete them once they are no longer needed and no legal
+		retention period applies.
+	</p>
+
+	<h2>8. Your rights</h2>
+	<p>
+		You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing
+		(Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests (Art. 21). Write to
+		the address above to exercise them.
+	</p>
+	<p>
+		You may also lodge a complaint with a data protection supervisory authority, for instance the Unabhängiges
+		Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Kiel.
+	</p>
+
+	<p>As of December 2026</p>
+</Layout>

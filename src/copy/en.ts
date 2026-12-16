@@ -104,6 +104,8 @@ export const en: Copy = {
 		status: "As of December 2026 · the site is being built",
 		imprint: "Legal notice",
 		responsible: "Responsible",
+		privacy: "Privacy",
+		email: "E-mail",
 		license: "Code: AGPL-3.0 · texts and data: CC BY 4.0",
 		source: "Source code on GitHub",
 	},
