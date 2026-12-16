@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# The gate before every commit: the house rules, the type check, the build
+# and the checks on what was built (`pnpm check`). Wired by `just setup`.
+# Homebrew is appended to PATH, never prepended: its python3 would shadow
+# the system's for everything started from here.
+#
+# Part of the template: do not edit in a site.
+set -euo pipefail
+export PATH="$PATH:/home/linuxbrew/.linuxbrew/bin"
+exec pnpm check

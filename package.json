@@ -1,0 +1,42 @@
+{
+	"name": "malenter.de",
+	"type": "module",
+	"version": "0.0.1",
+	"private": true,
+	"license": "AGPL-3.0-or-later",
+	"packageManager": "pnpm@12.24.0",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build && node scripts/build-htaccess.mjs",
+		"preview": "astro preview",
+		"check": "biome check && node scripts/check-rules.mjs && astro check && pnpm build && node scripts/check-dist.mjs",
+		"check:browser": "pnpm build && node scripts/check-browser.mjs",
+		"fix": "biome check --write && biome format --write",
+		"smoke": "node scripts/smoke.mjs",
+		"draft": "pnpm build && node scripts/draft-html.mjs",
+		"astro": "astro"
+	},
+	"dependencies": {
+		"astro": "^7.4.2",
+		"sharp": "^0.35.5"
+	},
+	"devDependencies": {
+		"@astrojs/check": "^0.9.12",
+		"@biomejs/biome": "2.6.10",
+		"@tailwindcss/vite": "^4.3.5",
+		"tailwindcss": "^4.3.5",
+		"typescript": "~6.0.3"
+	},
+	"checks": {
+		"mailAddresses": {
+			"kontakt@malenter.de": "the site's contact address"
+		}
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "26.13.0",
+			"onFail": "download"
+		}
+	}
+}

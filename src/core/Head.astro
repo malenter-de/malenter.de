@@ -1,0 +1,57 @@
+---
+// Everything a page puts into <head>. The layout passes what the page is;
+// this component knows what search engines, link previews and AI agents
+// expect of it, in every language the site has.
+//
+// Part of the template (src/core/): do not edit in a site.
+import { site } from "../data/site";
+import { defaultLocale, type Locale, localeInfo, locales } from "../i18n/locales";
+import { type PageKey, routes } from "../i18n/routes";
+
+interface Props {
+	locale: Locale;
+	/** The page's key in src/i18n/routes.ts. Omit on a page that exists
+	    once for every language (404): it gets no hreflang. */
+	page?: PageKey;
+	/** The complete title, as the browser tab shows it. */
+	title: string;
+	description: string;
+	/** Absolute address of the picture a shared link shows. */
+	image?: URL | string;
+	/** Keep the page out of search results. */
+	noindex?: boolean;
+}
+
+const { locale, page, title, description, image, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const indexed = page && !noindex ? page : undefined;
+// the page file that switches the touch icon on (src/core/touch-icon.ts)
+const touchIcon = Object.keys(import.meta.glob("../pages/apple-touch-icon.png.ts")).length > 0;
+---
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+{indexed &&
+	locales.length > 1 &&
+	locales.map((code) => <link rel="alternate" hreflang={code} href={absolute(routes[indexed][code])} />)}
+{indexed && locales.length > 1 && (
+	<link rel="alternate" hreflang="x-default" href={absolute(routes[indexed][defaultLocale])} />
+)}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={site.name}>
+<meta property="og:locale" content={localeInfo[locale].ogLocale}>
+{locales
+	.filter((code): boolean => code !== locale)
+	.map((code) => <meta property="og:locale:alternate" content={localeInfo[code].ogLocale} />)}
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+{!noindex && <meta property="og:url" content={canonical} />}
+{image && <meta property="og:image" content={String(image)} />}
+<link rel="alternate" type="text/plain" href={`${routes.home[locale]}llms.txt`} title="llms.txt">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{touchIcon && <link rel="apple-touch-icon" href="/apple-touch-icon.png" />}
+<slot />

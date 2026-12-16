@@ -1,0 +1,70 @@
+/* Arbo family look: built from arbo_design tokens (src/styles/arbo/).
+   Every colour pair is checked by both arbo_design and scripts/check-rules.mjs.
+
+   @contrast --ink on --ground 7
+   @contrast --ink on --surface 7
+   @contrast --muted on --ground 7
+   @contrast --muted on --surface 7
+   @contrast --blue on --ground 7
+   @contrast --blue on --surface 7
+   @contrast --on-blue on --blue 7
+   @contrast --on-blue on --blue-hover 7
+   @contrast --area-text on --area-soft 7 */
+
+@import "./arbo/tokens.css";
+
+@font-face {
+	font-family: "Geist";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../assets/fonts/geist-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+	font-family: "Geist Mono";
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url("../assets/fonts/geist-mono-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+:root {
+	color-scheme: light;
+	--ground: var(--arbo-bg);
+	--surface: var(--arbo-surface);
+	--surface-2: var(--arbo-surface-2);
+	--ink: var(--arbo-text);
+	--muted: var(--arbo-text-muted);
+	--blue: var(--arbo-primary);
+	--blue-hover: var(--arbo-primary-hover);
+	--on-blue: var(--arbo-primary-ink);
+	--focus: var(--arbo-focus);
+	--rule: var(--arbo-border);
+	--area: var(--arbo-cat-cornflower);
+	--area-soft: var(--arbo-cat-cornflower-soft);
+	--area-text: var(--arbo-cat-cornflower-text);
+	--body: var(--arbo-font-sans);
+	--display: var(--arbo-font-sans);
+	--mono: var(--arbo-font-mono);
+	--text: 17px;
+	--radius: var(--arbo-radius);
+	--radius-box: var(--arbo-radius-box);
+}
+
+:root[data-theme="dark"] {
+	color-scheme: dark;
+	--ground: var(--arbo-bg);
+	--surface: var(--arbo-surface);
+	--surface-2: var(--arbo-surface-2);
+	--ink: var(--arbo-text);
+	--muted: var(--arbo-text-muted);
+	--blue: var(--arbo-primary);
+	--blue-hover: var(--arbo-primary-hover);
+	--on-blue: var(--arbo-primary-ink);
+	--focus: var(--arbo-focus);
+	--rule: var(--arbo-border);
+	--area: var(--arbo-cat-cornflower);
+	--area-soft: var(--arbo-cat-cornflower-soft);
+	--area-text: var(--arbo-cat-cornflower-text);
+}

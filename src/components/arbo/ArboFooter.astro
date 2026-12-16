@@ -1,0 +1,116 @@
+---
+// Unified Arbo-family footer shared across arbosphere.de and silvasonic.de.
+export interface FooterColumn {
+	heading: string;
+	links: readonly { label: string; href: string; external?: boolean }[];
+}
+interface Props {
+	brand: string;
+	summary: string;
+	columns: readonly FooterColumn[];
+	legalNote: string;
+}
+const { brand, summary, columns, legalNote } = Astro.props;
+---
+
+<footer class="arbo-footer">
+	<div class="wrap">
+		<div class="footer-grid">
+			<div class="footer-brand">
+				<div class="footer-brand-head">
+					<slot name="mark" />
+					<strong>{brand}</strong>
+				</div>
+				<p>{summary}</p>
+			</div>
+			{columns.map((col) => (
+				<div class="footer-col">
+					<h3>{col.heading}</h3>
+					<ul>
+						{col.links.map((link) => (
+							<li>
+								<a
+									href={link.href}
+									target={link.external ? "_blank" : undefined}
+									rel={link.external ? "noreferrer" : undefined}
+								>
+									{link.label}
+								</a>
+							</li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+		<div class="footer-bottom">
+			<span>{legalNote}</span>
+		</div>
+	</div>
+</footer>
+
+<style>
+.arbo-footer {
+	border-top: 1px solid var(--arbo-hairline);
+	padding-block: 3.5rem 2.75rem;
+	color: var(--muted);
+	font-size: 0.88rem;
+}
+.footer-grid {
+	display: grid;
+	grid-template-columns: 1.5fr repeat(3, minmax(0, 1fr));
+	gap: 2.25rem;
+}
+.footer-brand-head {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	color: var(--ink);
+	font-size: 1rem;
+	letter-spacing: -0.02em;
+}
+.footer-brand p {
+	margin: 0.75rem 0 0;
+	max-width: 34ch;
+	line-height: 1.58;
+}
+.footer-col h3 {
+	margin: 0 0 0.85rem;
+	font-size: 0.76rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--ink);
+}
+.footer-col ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.5rem;
+}
+.footer-col a {
+	text-decoration: none;
+	color: var(--muted);
+}
+.footer-col a:hover {
+	color: var(--ink);
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+.footer-bottom {
+	margin-top: 2.5rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--arbo-hairline);
+	font-size: 0.8rem;
+}
+@media (max-width: 820px) {
+	.footer-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+@media (max-width: 520px) {
+	.footer-grid {
+		grid-template-columns: 1fr;
+	}
+}
+</style>

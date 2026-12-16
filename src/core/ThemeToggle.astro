@@ -1,0 +1,31 @@
+---
+// The light/dark button. It shows the moon by day and the sun by night:
+// the icon names where the button leads. core.css hides it until
+// ThemeScript has run, so it is never a button that does nothing. Size,
+// border and colour are the site's (.theme-toggle in its stylesheet).
+//
+// Part of the template (src/core/): do not edit in a site.
+interface Props {
+	/** What the button does, for a screen reader, in the page's language. */
+	label: string;
+	/** Icon size in CSS pixels. */
+	size?: number;
+}
+
+const { label, size = 22 } = Astro.props;
+---
+
+<button class="theme-toggle" type="button" aria-label={label}>
+	<svg class="theme-moon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
+		<path fill="currentColor" d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a8.5 8.5 0 1 0 11 11Z"></path>
+	</svg>
+	<svg class="theme-sun" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
+		<circle cx="12" cy="12" r="4.4" fill="currentColor"></circle>
+		<path
+			stroke="currentColor"
+			stroke-width="1.8"
+			stroke-linecap="round"
+			d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.4 5.4l1.8 1.8M16.8 16.8l1.8 1.8M5.4 18.6l1.8-1.8M16.8 7.2l1.8-1.8"
+		></path>
+	</svg>
+</button>

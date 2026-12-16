@@ -1,0 +1,40 @@
+---
+// DE | EN: plain links to the same page in each language. No detection by
+// browser language, no redirect, no script: the visitor chooses, and the
+// address says which language a page is in. The current language carries
+// aria-current. A link's name is what it shows and the language's full
+// name ("DE (Deutsch)"): a screen reader hears the language, and someone
+// who speaks to the browser can say what they see. A site with one language renders nothing. How the links
+// look is the site's (.lang in its stylesheet).
+//
+// Part of the template (src/core/): do not edit in a site.
+import { type Locale, localeInfo, locales } from "../i18n/locales";
+import { type PageKey, routes } from "../i18n/routes";
+
+interface Props {
+	locale: Locale;
+	/** The page's key in the routes table; without one the links lead to
+	    each language's start page. */
+	page?: PageKey;
+	/** Name of this navigation, for a screen reader, in the page's language. */
+	label: string;
+}
+
+const { locale, page = "home", label } = Astro.props;
+---
+
+{locales.length > 1 && (
+	<nav class="lang" aria-label={label}>
+		{locales.map((code) => (
+			<a
+				href={routes[page][code]}
+				hreflang={code}
+				lang={localeInfo[code].htmlLang}
+				aria-label={`${localeInfo[code].label} (${localeInfo[code].name})`}
+				aria-current={code === locale ? "true" : undefined}
+			>
+				{localeInfo[code].label}
+			</a>
+		))}
+	</nav>
+)}

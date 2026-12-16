@@ -1,0 +1,110 @@
+// The English text of the site, British English. Written from what the
+// German text says, not word for word, and it says nothing the German does
+// not. It must fill the shape of de.ts: a missing text stops the build.
+
+import type { Copy } from "./de";
+
+export const en: Copy = {
+	meta: {
+		title: "Malenter – open information for Malente and its villages",
+		description:
+			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates and environmental data of Malente – in one place, free of charge and clearly explained.",
+	},
+	ui: {
+		skip: "Skip to content",
+		mainNav: "Main navigation",
+		languageNav: "Language",
+		themeToggle: "Switch between light and dark view",
+	},
+	tagline: "Open information for Malente",
+	sections: {
+		idea: { id: "idea", label: "The idea" },
+		plans: { id: "plans", label: "What is coming" },
+		principles: { id: "principles", label: "Principles" },
+	},
+	hero: {
+		status: "In the making",
+		eyebrow: "Bad Malente-Gremsmühlen and the villages around it",
+		titleLead: "What happens in Malente –",
+		titleAccent: "open and easy to follow.",
+		lede: "Malenter brings together what is scattered today: the municipal budget, the council meetings, the local calendar and data about our lakes and our environment. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
+		cta: "What is coming",
+		imageAlt: "Aerial view in spring: lakes, woods, fields and villages around Malente under a blue sky",
+	},
+	idea: {
+		statement: "Much of it is public – but hard to find.",
+		paragraphs: [
+			"Budgets sit in the council information system as long PDF files. Dates, decisions and news are spread across notice boards, paywalled newspapers and Facebook groups. Anyone who wants to know what is being decided locally has to go looking.",
+			"And where data is openly available, on water levels or drinking water quality for instance, the explanation is usually missing: what does this value mean, what can it be compared with, is it good or bad?",
+		],
+		imageAlt: "Snow-covered houses and gardens between two lakes, seen from the air in winter",
+	},
+	plans: {
+		statement: "Five things, in one place.",
+		lede: "The site grows step by step. This is the plan:",
+		planned: "planned",
+		items: [
+			{
+				label: "Budget",
+				title: "Open budget",
+				text: "The municipality's income and spending across every budget year: searchable, as charts and with an explanation of where the money goes.",
+			},
+			{
+				label: "Council",
+				title: "Council meetings and minutes",
+				text: "Agendas, decisions and minutes of the municipal council and its committees, briefly summarised and easy to find.",
+			},
+			{
+				label: "Calendar",
+				title: "Malenter calendar",
+				text: "Meetings, events and deadlines in one calendar, which you can also subscribe to on your phone.",
+			},
+			{
+				label: "Voices",
+				title: "Voices from local politics",
+				text: "Contributions from the parties, the council and residents in a blog format, side by side and open to every side.",
+			},
+		],
+		data: {
+			label: "Environment & open data",
+			title: "Data from the region, explained",
+			text: "Lake water levels, drinking water analyses and further open data from the region in one place. For every dataset: where it comes from, what it measures and how to read it. A number without context helps no one.",
+			imageAlt: "A kingfisher perched on a reed stem in front of a snow-covered jetty by the water",
+		},
+	},
+	principles: {
+		statement: "Transparent, open, free of charge.",
+		lede: "Malenter is an open-source project: the code is public on GitHub, and the prepared data is open data. Anyone can see how it is made, and help build it.",
+		items: [
+			{
+				title: "Transparent",
+				text: "Every figure gets its source, its context and an interpretation you can follow without expert knowledge. How the site calculates is open in the code.",
+			},
+			{
+				title: "Open source and open data",
+				text: "All of the code is free software on GitHub. The prepared data is open to download and reuse, by other municipalities too.",
+			},
+			{
+				title: "Free of charge, no adverts",
+				text: "Free to read, with no subscription, no sign-up and no advertising. For everyone who lives in Malente and everyone interested in it.",
+			},
+			{
+				title: "Independent and non-partisan",
+				text: "Not a service of the municipality or of any party, but a non-profit project by people from Malente for people from Malente.",
+			},
+		],
+		contribute: {
+			title: "Contributions welcome",
+			text: "Code, data, texts, ideas or a bug you found: contributions are welcome on GitHub.",
+			cta: "Contribute on GitHub",
+		},
+	},
+	footer: {
+		note: "Malenter is an independent, non-profit open-source project in the making. It is not a service of the municipality of Malente.",
+		status: "As of December 2026 · the site is being built",
+		imprint: "Legal notice",
+		responsible: "Responsible",
+		license: "Code: AGPL-3.0 · texts and data: CC BY 4.0",
+		source: "Source code on GitHub",
+	},
+};

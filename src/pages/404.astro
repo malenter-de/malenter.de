@@ -1,0 +1,42 @@
+---
+// Shown by the webspace for an address that does not exist (ErrorDocument
+// in public/.htaccess). The server has one such page for every address, so
+// it speaks both languages; its frame is the German one.
+import { copy } from "../copy";
+import { localeInfo, locales } from "../i18n/locales";
+import { routes } from "../i18n/routes";
+import Layout from "../layouts/Layout.astro";
+
+const text = {
+	de: { title: "Diese Seite gibt es nicht.", hint: "Vielleicht finden Sie hier, was Sie suchen:", home: "Startseite" },
+	en: {
+		title: "This page does not exist.",
+		hint: "Perhaps you will find what you are looking for here:",
+		home: "Start page",
+	},
+};
+---
+
+<Layout locale="de" title="Seite nicht gefunden · Page not found" description={text.de.title} noindex>
+	{locales.map((locale, index) => {
+		const t = copy[locale];
+		const home = routes.home[locale];
+		const Title = index === 0 ? "h1" : "h2";
+		return (
+			<section class="section" lang={localeInfo[locale].htmlLang}>
+				<Title class="title">{text[locale].title}</Title>
+				<p class="prose">{text[locale].hint}</p>
+				<ul class="list">
+					<li>
+						<a href={home}>{text[locale].home}</a>
+					</li>
+					{[t.sections.idea, t.sections.plans, t.sections.principles].map((section) => (
+						<li>
+							<a href={`${home}#${section.id}`}>{section.label}</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		);
+	})}
+</Layout>

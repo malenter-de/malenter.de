@@ -1,0 +1,254 @@
+@import "tailwindcss";
+@import "./arbo/site.css";
+
+/* Arbo editorial base layer — strictly token-driven, zero raw colours, no DaisyUI. */
+
+html {
+	font-family: var(--body);
+	font-size: var(--text);
+	background: var(--ground);
+	color: var(--ink);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+}
+
+body {
+	margin: 0;
+	line-height: 1.58;
+	background: var(--ground);
+	color: var(--ink);
+}
+
+code,
+.mono {
+	font-family: var(--mono);
+	font-variant-numeric: tabular-nums;
+}
+
+.tnum {
+	font-variant-numeric: tabular-nums;
+}
+
+.wrap {
+	width: min(1160px, 100% - 2.5rem);
+	margin-inline: auto;
+}
+
+.section {
+	padding-block: clamp(4rem, 7.5vw, 6.75rem);
+}
+
+.rule-top {
+	border-top: 1px solid var(--arbo-hairline);
+}
+
+/* Floating chrome glass (nav bars and overlays only) */
+.arbo-glass {
+	background: var(--arbo-glass-bg);
+	backdrop-filter: blur(20px) saturate(160%);
+	-webkit-backdrop-filter: blur(20px) saturate(160%);
+	border-color: var(--arbo-glass-border);
+	box-shadow: var(--arbo-shadow-soft), var(--arbo-glass-highlight);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+	.arbo-glass {
+		background: var(--surface);
+		backdrop-filter: none;
+		-webkit-backdrop-filter: none;
+	}
+}
+
+.arbo-surface {
+	background: var(--surface);
+	border: 1px solid var(--arbo-hairline);
+	border-radius: 1.25rem;
+	box-shadow: var(--arbo-shadow-soft), var(--arbo-glass-highlight);
+}
+
+.arbo-stage {
+	border-radius: 1.35rem;
+	overflow: hidden;
+	border: 1px solid var(--arbo-hairline);
+	box-shadow: var(--arbo-shadow-stage);
+	background: var(--surface);
+}
+
+.display-xl {
+	margin: 0;
+	font-size: clamp(1.95rem, 5.2vw, 4.25rem);
+	font-weight: 650;
+	line-height: 1.05;
+	letter-spacing: -0.04em;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+}
+
+.display-lg {
+	margin: 0;
+	font-size: clamp(1.6rem, 3.6vw, 2.95rem);
+	font-weight: 650;
+	line-height: 1.1;
+	letter-spacing: -0.035em;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+}
+
+.display-md {
+	margin: 0;
+	font-size: clamp(1.25rem, 2.1vw, 1.75rem);
+	font-weight: 620;
+	line-height: 1.22;
+	letter-spacing: -0.025em;
+	text-wrap: balance;
+}
+
+.lead {
+	margin: 0;
+	font-size: clamp(1.03rem, 1.45vw, 1.2rem);
+	line-height: 1.62;
+	color: var(--muted);
+	max-width: 58ch;
+	text-wrap: pretty;
+}
+
+.brand-gradient {
+	background: var(--arbo-gradient-nature);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+/* Primary and secondary pill actions (44px min touch target) */
+.arbo-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	min-height: 2.75rem;
+	padding: 0 1.25rem;
+	border-radius: 999px;
+	font-size: 0.92rem;
+	font-weight: 560;
+	letter-spacing: -0.01em;
+	text-decoration: none;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition:
+		background-color 160ms ease,
+		border-color 160ms ease,
+		transform 140ms ease;
+}
+
+.arbo-btn-primary {
+	background: var(--blue);
+	color: var(--on-blue);
+}
+
+.arbo-btn-primary:hover {
+	background: var(--blue-hover);
+	transform: translateY(-1px);
+}
+
+.arbo-btn-secondary {
+	background: var(--surface);
+	color: var(--ink);
+	border-color: var(--arbo-hairline-strong);
+}
+
+.arbo-btn-secondary:hover {
+	background: var(--surface-2);
+}
+
+/* Accessible touch targets for core LanguageLinks and ThemeToggle */
+.lang {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.lang a,
+.lang [aria-current],
+.theme-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.25rem;
+	min-height: 2.25rem;
+	padding: 0 0.55rem;
+	border-radius: 999px;
+	font-size: 0.82rem;
+	font-weight: 560;
+	text-decoration: none;
+	color: var(--muted);
+	background: transparent;
+	border: 1px solid transparent;
+	cursor: pointer;
+}
+
+.lang a:hover,
+.theme-toggle:hover {
+	color: var(--ink);
+	background: var(--surface-2);
+}
+
+.lang [aria-current="page"] {
+	color: var(--ink);
+	background: var(--surface-2);
+	border-color: var(--arbo-hairline);
+}
+
+.theme-toggle {
+	border-color: var(--arbo-hairline-strong);
+	color: var(--ink);
+}
+
+/* Legal & long-form prose container */
+.prose-page {
+	padding-block: clamp(3rem, 6vw, 5rem);
+	max-width: 68ch;
+}
+
+.prose-page h1 {
+	margin: 0 0 1.5rem;
+	font-size: clamp(2rem, 4vw, 2.75rem);
+	font-weight: 650;
+	letter-spacing: -0.035em;
+	line-height: 1.12;
+}
+
+.prose-page h2 {
+	margin: 2.25rem 0 0.75rem;
+	font-size: 1.35rem;
+	font-weight: 620;
+	letter-spacing: -0.02em;
+}
+
+.prose-page h3 {
+	margin: 1.5rem 0 0.5rem;
+	font-size: 1.05rem;
+	font-weight: 600;
+}
+
+.prose-page p,
+.prose-page ul {
+	color: var(--muted);
+	line-height: 1.68;
+}
+
+.prose-page a {
+	color: var(--blue);
+	text-underline-offset: 0.2em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		/* biome-ignore lint/complexity/noImportantStyles: a visitor who asked for less motion gets none, whatever a component sets */
+		transition: none !important;
+		/* biome-ignore lint/complexity/noImportantStyles: as above */
+		animation: none !important;
+	}
+}

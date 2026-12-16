@@ -1,0 +1,64 @@
+---
+// Displays an honest, consistent development-maturity badge.
+interface Props {
+	level: "pre-alpha" | "active" | "in-progress" | "planned";
+	label: string;
+}
+const { level, label } = Astro.props;
+---
+
+<span class={`status-badge status-${level}`}>
+	<span class="status-dot" aria-hidden="true"></span>
+	<span>{label}</span>
+</span>
+
+<style>
+.status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	padding: 0.24rem 0.65rem;
+	border-radius: 999px;
+	font-family: var(--mono);
+	font-size: 0.74rem;
+	font-weight: 560;
+	letter-spacing: 0.02em;
+	width: fit-content;
+	max-width: 100%;
+	line-height: 1.35;
+}
+.status-dot {
+	width: 0.42rem;
+	height: 0.42rem;
+	border-radius: 999px;
+	flex-shrink: 0;
+}
+.status-pre-alpha {
+	background: var(--arbo-warning-soft);
+	color: var(--arbo-warning-text);
+}
+.status-pre-alpha .status-dot {
+	background: var(--arbo-warning-text);
+}
+.status-active {
+	background: var(--arbo-success-soft);
+	color: var(--arbo-success-text);
+}
+.status-active .status-dot {
+	background: var(--arbo-success);
+}
+.status-in-progress {
+	background: var(--area-soft);
+	color: var(--area-text);
+}
+.status-in-progress .status-dot {
+	background: var(--area);
+}
+.status-planned {
+	background: var(--surface-2);
+	color: var(--muted);
+}
+.status-planned .status-dot {
+	background: var(--muted);
+}
+</style>

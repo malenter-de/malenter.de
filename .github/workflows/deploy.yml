@@ -1,0 +1,131 @@
+# Publish the site: build with the pinned toolchain, mirror dist/ onto a
+# webspace over FTPS, then ask the site whether it answers as it should.
+# Started by hand ("Run workflow" on GitHub, `just deploy` or
+# `just deploy-preview`), never by a push: what is on a server changes
+# when someone decides it does.
+#
+# Two places (docs/development/deploy.md):
+#   live      the site itself, from main, onto its own webspace
+#   preview   one version of preview.json onto a password-protected
+#             webspace, under that version's own host name, closed to
+#             search engines
+#
+# Repository secrets:
+#   FTP_HOST, FTP_USER, FTP_PASSWORD     the site's webspace: an FTP user
+#                                        limited to the site's folder
+#   PREVIEW_FTP_HOST, PREVIEW_FTP_USER,
+#   PREVIEW_FTP_PASSWORD                 the same for the previews' folder
+#   PREVIEW_AUTH                         user:password of the previews'
+#                                        password protection, for the
+#                                        smoke test
+name: deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      to:
+        description: "Where to: the live site, or a preview"
+        type: choice
+        options: [live, preview]
+        default: live
+      version:
+        description: "For a preview: the version's name in preview.json"
+        type: string
+        default: ""
+      smoke:
+        description: "Check the site after the upload (off while the address does not point at this webspace yet)"
+        type: boolean
+        default: true
+
+# The job reads the repository and nothing else.
+permissions:
+  contents: read
+
+# Two uploads into the same place would interleave their files.
+concurrency:
+  group: deploy-${{ inputs.to }}-${{ inputs.version }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Only main goes live, whatever branch the button was pressed on. A
+    # preview may show any branch.
+    if: github.ref == 'refs/heads/main' || inputs.to == 'preview'
+    env:
+      PNPM_HOME: /opt/pnpm
+    steps:
+      # Actions are pinned by commit, the release in the comment: a tag can be
+      # moved to other code, a commit cannot. A template release moves them.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: curl -fsSL https://get.pnpm.io/install.sh | ENV="$HOME/.bashrc" SHELL=/bin/bash bash -
+      - run: echo "$PNPM_HOME/bin" >> "$GITHUB_PATH"
+      - run: pnpm install --frozen-lockfile
+      # A preview is built for its own address and with its version's
+      # switches; the script refuses a name preview.json does not have.
+      - name: Choose the preview's version
+        if: inputs.to == 'preview'
+        env:
+          VERSION: ${{ inputs.version }}
+        run: pnpm exec node scripts/preview-target.mjs "$VERSION" >> "$GITHUB_ENV"
+      # The gate: nothing is uploaded that does not pass it.
+      - run: pnpm check
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends lftp
+      - name: Upload dist/
+        env:
+          TO: ${{ inputs.to }}
+          LIVE_FTP_HOST: ${{ secrets.FTP_HOST }}
+          LIVE_FTP_USER: ${{ secrets.FTP_USER }}
+          LIVE_FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          PREVIEW_FTP_HOST: ${{ secrets.PREVIEW_FTP_HOST }}
+          PREVIEW_FTP_USER: ${{ secrets.PREVIEW_FTP_USER }}
+          PREVIEW_FTP_PASSWORD: ${{ secrets.PREVIEW_FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          # Each place has its own three secrets, and a missing one stops
+          # the run: a preview never falls back onto the live webspace.
+          if [ "$TO" = preview ]; then
+            host="${PREVIEW_FTP_HOST:?repository secret PREVIEW_FTP_HOST is not set}"
+            user="${PREVIEW_FTP_USER:?repository secret PREVIEW_FTP_USER is not set}"
+            export LFTP_PASSWORD="${PREVIEW_FTP_PASSWORD:?repository secret PREVIEW_FTP_PASSWORD is not set}"
+            # A version has a folder of its own, named after it.
+            dir="${REMOTE_DIR:?the preview step set no folder}"
+          else
+            host="${LIVE_FTP_HOST:?repository secret FTP_HOST is not set}"
+            user="${LIVE_FTP_USER:?repository secret FTP_USER is not set}"
+            export LFTP_PASSWORD="${LIVE_FTP_PASSWORD:?repository secret FTP_PASSWORD is not set}"
+            # The live site fills the FTP user's folder.
+            dir=.
+          fi
+          # TLS is required and the server's certificate is verified: a
+          # password is never sent to a host that cannot prove its name.
+          # A command that fails ends the session: a folder that cannot be
+          # entered must never leave the mirror in the one above it.
+          settings='set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate true; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit true'
+          ftp() { lftp --env-password -u "$user" -e "$settings; $1; bye" "$host"; }
+          # The listing is read whole before grep looks at it: in a pipe,
+          # grep -q stops at the first match and lftp's broken pipe would
+          # count as "not there" under pipefail.
+          if [ "$dir" != . ] && ! grep -qx "$dir/\?" <<<"$(ftp "cls -1")"; then
+            ftp "mkdir $dir"
+          fi
+          # The mirror deletes what dist/ no longer has. It may only do that
+          # in a folder that is empty or already holds this kind of site:
+          # an FTP user that sees more than the site's folder stops here.
+          listing="$(ftp "cd $dir; cls -1")"
+          if [ -n "$listing" ] && ! grep -qx '_astro/\?' <<<"$listing"; then
+            echo "The target folder is not empty and holds no _astro/: refusing to mirror over it." >&2
+            echo "$listing" | head -20 >&2
+            exit 1
+          fi
+          ftp "cd $dir; mirror --reverse --delete --ignore-time --parallel=4 --verbose dist/ ./"
+      # The upload is not the end: does the address serve this build, by
+      # https, with its old addresses and its headers (scripts/smoke.mjs)?
+      - name: Smoke test
+        if: inputs.smoke
+        env:
+          SMOKE_AUTH: ${{ inputs.to == 'preview' && secrets.PREVIEW_AUTH || '' }}
+        run: pnpm smoke

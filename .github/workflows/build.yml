@@ -1,0 +1,38 @@
+# Does the site install and build on a machine that has nothing for it?
+# Debian in a bare container. Runs by hand and when the toolchain changes,
+# not on every change of a page: `just check` is the gate for those.
+# Windows is windows.yml, started by hand only.
+name: build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
+      - .github/workflows/build.yml
+
+# The job reads the repository and nothing else.
+permissions:
+  contents: read
+
+jobs:
+  debian:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container: debian:stable
+    env:
+      PNPM_HOME: /opt/pnpm
+    steps:
+      # libatomic1 is the one system library the Node that pnpm downloads needs
+      - run: apt-get update && apt-get install -y --no-install-recommends ca-certificates curl libatomic1
+      # Actions are pinned by commit, the release in the comment: a tag can be
+      # moved to other code, a commit cannot. A template release moves them.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: curl -fsSL https://get.pnpm.io/install.sh | ENV="$HOME/.bashrc" SHELL=/bin/bash bash -
+      - run: echo "$PNPM_HOME/bin" >> "$GITHUB_PATH"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check

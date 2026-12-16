@@ -1,0 +1,34 @@
+// /en/llms.txt: the English version of src/pages/llms.txt.ts, built the
+// same way from the facts and the English text. It covers what the German
+// one covers and nothing more.
+import type { APIRoute } from "astro";
+import { en as t } from "../../copy/en";
+import { site } from "../../data/site";
+import { routes } from "../../i18n/routes";
+
+export const GET: APIRoute = ({ site: origin }) => {
+	const url = (path: string) => new URL(path, origin).href;
+	const plans = [...t.plans.items, t.plans.data].map((item) => `- ${item.title}: ${item.text}`).join("\n");
+
+	const text = `# ${site.name} – ${t.tagline}
+
+> ${t.meta.description}
+
+${t.footer.note}
+
+${t.principles.lede} ${site.github}
+
+${t.footer.imprint}: ${site.owner}, ${site.street}, ${site.zip} ${site.city}
+
+## ${t.sections.plans.label} (${t.plans.planned})
+
+${plans}
+
+## Pages
+
+- [Start page](${url(routes.home.en)})
+- [Deutsche Fassung dieses Textes](${url("/llms.txt")})
+`;
+
+	return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+};

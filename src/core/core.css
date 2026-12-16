@@ -1,0 +1,118 @@
+/* The ground every site of the template stands on: a reset and the rules
+   that keep a page usable by keyboard, screen reader and a visitor who
+   asked for less motion. No colour and no typeface: those are the site's
+   (src/styles/theme.css). Import it before the site's own stylesheets.
+
+   Part of the template (src/core/): do not edit in a site. */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	* {
+		/* biome-ignore lint/complexity/noImportantStyles: a visitor who asked for less motion gets none, whatever a component sets */
+		animation: none !important;
+		/* biome-ignore lint/complexity/noImportantStyles: as above */
+		transition: none !important;
+	}
+}
+
+body {
+	margin: 0;
+	-webkit-font-smoothing: antialiased;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+address {
+	margin: 0;
+}
+
+address {
+	font-style: normal;
+}
+
+/* The keyboard's position is always visible. A site sets --focus to the
+   colour that stands out on its ground. */
+:focus-visible {
+	outline: 2px solid var(--focus, currentColor);
+	outline-offset: 3px;
+}
+
+/* What a jump lands on clears a header that stays in the window: the site
+   sets --header-height to that header's height. */
+[id] {
+	scroll-margin-top: var(--header-height, 0px);
+}
+
+/* For the keyboard: the first Tab offers a jump past the header. The site
+   gives it colours (.skip). */
+.skip {
+	position: absolute;
+	left: 16px;
+	top: -100px;
+	z-index: 100;
+	padding: 12px 18px;
+	text-decoration: none;
+}
+
+.skip:focus {
+	top: 12px;
+}
+
+/* Read aloud, not shown */
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* The light/dark button exists only once the script has set a theme, and
+   shows the icon of the theme it leads to. */
+.theme-toggle {
+	display: none;
+	cursor: pointer;
+}
+
+:root[data-theme] .theme-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.theme-toggle .theme-sun,
+:root[data-theme="dark"] .theme-toggle .theme-moon {
+	display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-sun {
+	display: block;
+}

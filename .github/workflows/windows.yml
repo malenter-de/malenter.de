@@ -1,0 +1,30 @@
+# Would the site still install and build on Windows, if its owner ever had
+# to? The script a visitor double-clicks, on a clean Windows runner: winget,
+# the install and `build`. Opening the browser and a Windows 11 desktop are
+# not part of the run.
+#
+# Started by hand only (`just check-windows`, or "Run workflow" on GitHub):
+# before a site is handed to its owner, and after a large step of the
+# toolchain. No push starts it, so no commit waits for a Windows runner.
+name: windows
+
+on:
+  workflow_dispatch:
+
+# The job reads the repository and nothing else.
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      # Actions are pinned by commit, the release in the comment: a tag can be
+      # moved to other code, a commit cannot. A template release moves them.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # stdin from NUL so the script's `pause` returns instead of waiting
+      - run: cmd /c "start-windows.cmd build < NUL"
+      - run: if (-not (Test-Path dist\index.html)) { exit 1 }

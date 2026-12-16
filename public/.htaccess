@@ -1,0 +1,11 @@
+# Apache rules for the webspace: the site's own part. The build adds below
+# it what is the same on every site: https and the one host name, cache,
+# compression and the security headers (scripts/build-htaccess.mjs). Do not
+# write a host-name rule here: the build writes it for the address it was
+# built for, which for a preview is another one.
+
+ErrorDocument 404 /404.html
+
+# The addresses of an old site go here, one `Redirect 301 /old /new` each
+# (or `Redirect gone /old`), so that links and search results from before
+# still arrive. The smoke test asks every one of them.

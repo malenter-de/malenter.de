@@ -1,0 +1,45 @@
+---
+// Editorial section header: eyebrow indicator + display heading + optional lead.
+interface Props {
+	eyebrow: string;
+	title: string;
+	lead?: string;
+	headingId?: string;
+}
+const { eyebrow, title, lead, headingId } = Astro.props;
+---
+
+<div class="section-intro">
+	<div class="eyebrow">
+		<span class="eyebrow-dot" aria-hidden="true"></span>
+		<span>{eyebrow}</span>
+	</div>
+	<h2 id={headingId} class="display-lg">{title}</h2>
+	{lead && <p class="lead">{lead}</p>}
+</div>
+
+<style>
+.section-intro {
+	max-width: 46rem;
+	display: grid;
+	gap: 0.85rem;
+}
+.eyebrow {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-family: var(--mono);
+	font-size: 0.75rem;
+	font-weight: 560;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--area-text);
+}
+.eyebrow-dot {
+	width: 0.45rem;
+	height: 0.45rem;
+	border-radius: 999px;
+	background: var(--area);
+	flex-shrink: 0;
+}
+</style>

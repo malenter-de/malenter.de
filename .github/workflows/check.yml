@@ -1,0 +1,52 @@
+# The gate on a clean machine, on every push: format and lint, the house
+# rules, the type check, the build and the checks on what was built
+# (`pnpm check`), then the pass in a browser over every page, language,
+# theme and width (scripts/check-browser.mjs, with the Chrome the runner
+# has). A commit made without the hook, or from a machine where something
+# happened to be installed, is judged here.
+name: check
+
+on:
+  push:
+  workflow_dispatch:
+
+# The job reads the repository and nothing else.
+permissions:
+  contents: read
+
+# A newer push to the same branch replaces the run of the older one.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PNPM_HOME: /opt/pnpm
+    steps:
+      # Actions are pinned by commit, the release in the comment: a tag can be
+      # moved to other code, a commit cannot. A template release moves them.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: curl -fsSL https://get.pnpm.io/install.sh | ENV="$HOME/.bashrc" SHELL=/bin/bash bash -
+      - run: echo "$PNPM_HOME/bin" >> "$GITHUB_PATH"
+      # pnpm's store (the pinned Node and the packages) and the pinned
+      # axe-core, kept between runs and keyed by the lockfile and the script
+      # that pins axe-core. Only this workflow keeps a cache: deploy builds
+      # what goes onto a server from nothing a branch could have written.
+      - id: store
+        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ${{ steps.store.outputs.path }}
+            node_modules/.cache/check-browser
+          key: pnpm-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml', 'scripts/check-browser.mjs') }}
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      # dist/ is what `pnpm check` just built: the browser pass reads it as
+      # it is instead of building it a second time.
+      - run: pnpm exec node scripts/check-browser.mjs
