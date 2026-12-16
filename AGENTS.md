@@ -108,6 +108,11 @@ the municipality, a party, a tourist office or a start-up.
   three photos of the region. The originals are in
   `~/data/480_Webdev/malenter.de/fotos_original/`; `src/assets/` holds
   only the web copies made with `phototools resize`.
+- **Gendered German by writing both forms out** (Kyell, 2026-12-16):
+  "Bürgerinnen und Bürger", "Malenterinnen und Malenter"; a neutral word
+  where one reads naturally ("alle, die", "die Menschen im Ort"). No
+  asterisk, colon or generic masculine. Legal terms keep their legal form
+  (Bürgerentscheid).
 - **Independent and non-partisan in tone**: the page names no party and
   blames no one. A non-profit body loses that status by taking sides.
 

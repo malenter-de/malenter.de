@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau: Haushalt, Ratssitzungen, Termine, Bürgerbeteiligung und Umweltdaten aus Malente – an einem Ort, kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau: Haushalt, Ratssitzungen, Termine, Beteiligung der Bürgerinnen und Bürger und Umweltdaten aus Malente – an einem Ort, kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -52,7 +52,7 @@ export const de = {
 			{
 				label: "Rat",
 				title: "Ratssitzungen und Protokolle",
-				text: "Tagesordnungen, Beschlüsse und Protokolle von Gemeindevertretung und Ausschüssen, kurz zusammengefasst und leicht zu finden.",
+				text: "Sitzungen von Gemeindevertretung und Ausschüssen leichter zugänglich machen: vorab verständlich erklärt, was auf der Tagesordnung steht, hinterher Beschlüsse und Protokolle kurz zusammengefasst. Wir setzen uns für eine Geschäftsordnung ein, die Livestreams und veröffentlichte Aufzeichnungen der Sitzungen erlaubt.",
 			},
 			{
 				label: "Kalender",
@@ -66,10 +66,10 @@ export const de = {
 			},
 		],
 		participation: {
-			label: "Mitbestimmen",
-			title: "Meinungen und Unterschriften sammeln",
-			text: "Eine Plattform für direkte Demokratie im Ort: Zu einzelnen Themen gibt es ausführliche Informationen mit Quellen und den Argumenten aller Seiten, und dazu werden Meinungen und Unterschriften gesammelt.",
-			note: "Entschieden wird nicht auf malenter.de, sondern weiter in der Gemeindevertretung oder per Bürgerentscheid. Die Plattform macht sichtbar, was die Menschen im Ort bewegt, und gibt Anliegen Gewicht.",
+			label: "Beteiligung",
+			title: "Beteiligung der Bürgerinnen und Bürger",
+			text: "Zu einzelnen Themen informieren wir ausführlich, mit Quellen und den Argumenten aller Seiten. Bürgerinnen und Bürger können ihre Meinung sagen, an Abstimmungen teilnehmen und Anliegen mit ihrer Unterschrift unterstützen. Die Ergebnisse übergeben wir an die Gemeindevertretung.",
+			note: "Malenter hat keine Entscheidungsmacht und will keine: Entschieden wird weiter in der Gemeindevertretung. Die Plattform macht hörbar, was die Menschen im Ort bewegt, und bringt es dorthin, wo entschieden wird.",
 		},
 		data: {
 			label: "Umwelt & offene Daten",
@@ -96,7 +96,7 @@ export const de = {
 			},
 			{
 				title: "Unabhängig und überparteilich",
-				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein gemeinnütziges Projekt von Malentern für Malenter.",
+				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein gemeinnütziges Projekt von Malenterinnen und Malentern für Malenterinnen und Malenter.",
 			},
 		],
 		contribute: {
@@ -136,7 +136,7 @@ export const de = {
 				text: "Öffentlich auf GitHub: jede Änderung ist dort nachvollziehbar. Code unter AGPL-3.0, Texte und Daten unter CC BY 4.0.",
 			},
 			{
-				term: "Besucherdaten",
+				term: "Daten beim Besuch",
 				text: "Keine Cookies, kein Tracking, keine Inhalte von Dritten. Details in der Datenschutzerklärung.",
 			},
 		],

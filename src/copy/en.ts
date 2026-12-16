@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates, public participation and environmental data of Malente – in one place, free of charge and clearly explained.",
+			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates, residents' participation and environmental data of Malente – in one place, free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -53,7 +53,7 @@ export const en: Copy = {
 			{
 				label: "Council",
 				title: "Council meetings and minutes",
-				text: "Agendas, decisions and minutes of the municipal council and its committees, briefly summarised and easy to find.",
+				text: "Making the meetings of the municipal council and its committees easier to follow: what is on the agenda, explained clearly in advance, and decisions and minutes briefly summarised afterwards. We push for standing orders that allow the meetings to be streamed live and recordings to be published.",
 			},
 			{
 				label: "Calendar",
@@ -67,10 +67,10 @@ export const en: Copy = {
 			},
 		],
 		participation: {
-			label: "Have a say",
-			title: "Collecting opinions and signatures",
-			text: "A platform for direct democracy in the village: for single topics there is thorough information with sources and the arguments of every side, and opinions and signatures are collected.",
-			note: "Nothing is decided on malenter.de; decisions stay with the municipal council or a local referendum. The platform shows what moves people locally and gives their concerns weight.",
+			label: "Participation",
+			title: "Residents' participation",
+			text: "On single topics we inform thoroughly, with sources and the arguments of every side. Residents can give their opinion, take part in polls and back concerns with their signature. We hand the results over to the municipal council.",
+			note: "Malenter has no power to decide and wants none: decisions stay with the municipal council. The platform makes heard what moves people locally and carries it to where decisions are made.",
 		},
 		data: {
 			label: "Environment & open data",
