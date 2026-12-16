@@ -92,6 +92,25 @@ is English. The website's text is content: German and English in
 `src/copy/`, and in the page files of the long texts, each of which names
 its language in its first comment. The gate refuses German elsewhere.
 
+## The platform: one application per subdomain
+
+This repository is the landing page at `malenter.de` and nothing else.
+Every application of the platform (the budget, the council meetings, the
+calendar, participation, open data) runs under a subdomain of its own,
+`haushalt.malenter.de` and so on, from a repository of its own, on sapling
+at Hetzner (zone in `~/code/infra/hetzner_cloud`).
+
+- **An application that processes personal data has a privacy statement
+  of its own**, served on its subdomain and covering what it collects,
+  why, on which legal basis and for how long. The landing page's
+  statement covers `malenter.de` only and points to them.
+  **Why:** each application collects something different (a vote, a
+  signature, a subscription), and one shared statement would have to
+  change with every application and still describe none exactly
+  (Kyell, 2026-12-16).
+- The legal notice may be shared: every application links to the one in
+  this site's footer, or repeats it.
+
 ## The look, and what it must not become
 
 An open-information site for Malente and its villages, by residents for
@@ -140,8 +159,9 @@ is AGPL-3.0-or-later (`LICENSE`), texts and data are CC BY 4.0
 - **Privacy statement:** `src/pages/datenschutz.astro`, with its English
   version. It names All-Inkl (hosting, logs, mail), Hetzner (DNS), the
   stored theme choice and the links to GitHub. Anything that later
-  collects data (a form, a map, an embed, an analytics tool) changes it
-  in the same commit.
+  collects data on this landing page (a form, a map, an embed, an
+  analytics tool) changes it in the same commit; an application on a
+  subdomain brings its own (see "The platform").
 - **Deploy:** the KAS host `malenter.de` and the FTP user
   `deploy-malenter` (login `f0197d9e`); the three `FTP_*` secrets are set
   in the GitHub repository ([deploy.md](docs/development/deploy.md)).
