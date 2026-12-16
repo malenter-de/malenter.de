@@ -1,4 +1,4 @@
-# Idea: the open data portals haushalt and umwelt
+# Idea: the open data portals haushalt, umwelt and wahlen
 
 > **Status: idea, 2026-12-16 (Kyell).** Nothing built. Each portal becomes
 > an application of its own, on its own subdomain and in its own
@@ -11,8 +11,9 @@
 |---|---|
 | `haushalt.malenter.de` | The municipality's budget across every year: income and spending, by area and by year, today published only as PDF |
 | `umwelt.malenter.de` | Environmental data that matters locally: waters and lake levels, drinking water, biodiversity, climate, and more as it is found |
+| `wahlen.malenter.de` | Election results for Malente from 2020 on, every election at every level: municipal, district, state, federal, European; down to the polling district where published |
 
-Both are the same kind of thing, and are built alike:
+All three are the same kind of thing, and are built alike:
 
 1. **An open data portal:** every dataset as files to download and through
    an API, with its source, its licence and its history.
@@ -58,6 +59,9 @@ are recorded like any dataset in `~/code/infra/datasets`.
 - The budget: which years exist in which form, and whether the
   municipality would publish machine-readable data itself (then
   `haushalt` links there and retires, `AGENTS.md`, "Cooperation").
+- The elections: the official results come from the municipality, the
+  district's and the state's returning officers (Statistikamt Nord); which
+  of them publish machine-readable files, and from which year on.
 - The environment: which sources (the state's environment agency,
   water suppliers, the district, citizen science) and under which
   licences.

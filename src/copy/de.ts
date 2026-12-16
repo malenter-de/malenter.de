@@ -40,7 +40,7 @@ export const de = {
 		imageAlt: "Verschneite Häuser und Gärten zwischen zwei Seen, aus der Luft im Winter",
 	},
 	plans: {
-		statement: "Sechs Dinge, an einem Ort.",
+		statement: "Sieben Dinge, an einem Ort.",
 		lede: "Die Seite wächst Schritt für Schritt. Das ist der Plan:",
 		planned: "geplant",
 		items: [
@@ -48,6 +48,11 @@ export const de = {
 				label: "Haushalt",
 				title: "Offener Haushalt",
 				text: "Auf haushalt.malenter.de: Einnahmen und Ausgaben der Gemeinde über alle Haushaltsjahre, verständlich aufbereitet, als Grafik und mit Erläuterung, wohin das Geld fließt. Alle Zahlen auch als offene Daten, zum Herunterladen und über eine moderne Schnittstelle (API).",
+			},
+			{
+				label: "Wahlen",
+				title: "Wahlergebnisse",
+				text: "Auf wahlen.malenter.de: die Ergebnisse jeder Wahl seit 2020 für Malente, auf allen Ebenen von der Gemeinde über Kreis und Land bis zu Bund und Europa. Übersichtlich, vergleichbar über die Jahre und als offene Daten mit Schnittstelle (API).",
 			},
 			{
 				label: "Rat",

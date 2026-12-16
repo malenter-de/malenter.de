@@ -41,7 +41,7 @@ export const en: Copy = {
 		imageAlt: "Snow-covered houses and gardens between two lakes, seen from the air in winter",
 	},
 	plans: {
-		statement: "Six things, in one place.",
+		statement: "Seven things, in one place.",
 		lede: "The site grows step by step. This is the plan:",
 		planned: "planned",
 		items: [
@@ -49,6 +49,11 @@ export const en: Copy = {
 				label: "Budget",
 				title: "Open budget",
 				text: "On haushalt.malenter.de: the municipality's income and spending across every budget year, clearly presented, as charts and with an explanation of where the money goes. Every figure also as open data, to download and through a modern API.",
+			},
+			{
+				label: "Elections",
+				title: "Election results",
+				text: "On wahlen.malenter.de: the results of every election since 2020 for Malente, at every level from the municipality through district and state to federal and European. Clear, comparable over the years and as open data with an API.",
 			},
 			{
 				label: "Council",
