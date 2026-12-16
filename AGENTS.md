@@ -95,8 +95,8 @@ its language in its first comment. The gate refuses German elsewhere.
 ## The platform: one application per subdomain
 
 This repository is the landing page at `malenter.de` and nothing else.
-Everything behind it lives in `~/code/apps/malenter_platform`, a
-monorepo from `copier_repo`: the project's vision, roadmap, architecture
+Everything behind it lives in `~/code/apps/malenter_platform`
+(github.com/malenter-de/malenter_platform), a monorepo from `copier_repo`: the project's vision, roadmap, architecture
 and ideas, the data platform, and one package per application (the
 budget, the council meetings, the calendar, elections, environment).
 Each application runs under a subdomain of its own,

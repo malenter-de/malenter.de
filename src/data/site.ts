@@ -12,7 +12,7 @@ export const site = {
 	prelaunch: true,
 	place: "Malente",
 	region: "Schleswig-Holstein",
-	github: "https://github.com/kyellsen/malenter.de",
+	github: "https://github.com/malenter-de/malenter.de",
 	// The person responsible under § 5 DDG and § 18 MStV (the legal notice)
 	owner: "Kyell Jensen",
 	street: "Lindenweg 4",
