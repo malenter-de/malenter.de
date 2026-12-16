@@ -150,7 +150,7 @@ export const en: Copy = {
 			},
 			{
 				term: "Development",
-				text: "In public on GitHub, where every change can be traced. Code under AGPL-3.0, texts and data under CC BY 4.0.",
+				text: "In public on GitHub, where every change can be traced. Code under the MIT licence, texts and data under CC BY 4.0.",
 			},
 			{
 				term: "Visitor data",
@@ -165,7 +165,7 @@ export const en: Copy = {
 		responsible: "Responsible",
 		privacy: "Privacy",
 		email: "E-mail",
-		license: "Code: AGPL-3.0 · texts and data: CC BY 4.0",
+		license: "Code: MIT · texts and data: CC BY 4.0",
 		source: "Source code on GitHub",
 	},
 };

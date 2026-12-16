@@ -18,7 +18,7 @@ requests on GitHub. The rules for working in the repository are in
 
 ## Licence
 
-- **Code:** [GNU Affero General Public License v3.0 or later](LICENSE).
+- **Code:** [MIT](LICENSE).
 - **Texts and data:** [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0)
   (CC BY 4.0).
 - **Photos** in `src/assets/`: © Kyell Jensen, all rights reserved; they

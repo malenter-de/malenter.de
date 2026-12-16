@@ -5,7 +5,7 @@ rules for every repository are in the global agent layer; this file holds
 the site's own and every deviation from them. Humans start at
 [README.md](README.md).
 
-**Commit default:** propose — draft the message, Kyell commits.
+**Commit default:** execute — atomic commits and their push without asking, deploys included (Kyell, 2026-12-16).
 
 ## What this site is
 
@@ -155,9 +155,10 @@ The landing page is a preview of the idea. The legal notice is a block in
 the footer (`src/layouts/Layout.astro`, facts in `src/data/site.ts`), by
 Kyell's decision (2026-12-16). The project is free and open source: the
 repository is public on GitHub, contributions come through it, the code
-is AGPL-3.0-or-later (`LICENSE`), texts and data are CC BY 4.0
-(`LICENSE-CC-BY-4.0`), and the photos are Kyell's, under neither
-(Kyell, 2026-12-16).
+is MIT (`LICENSE`), as across the whole project, texts and data are
+CC BY 4.0 (`LICENSE-CC-BY-4.0`), and the photos are Kyell's, under
+neither (Kyell, 2026-12-16; AGPL until MIT was chosen for every
+repository the same day).
 
 - **Contact:** `malenter@kyelljensen.de`, a forward at All-Inkl to Kyell's
   own address (`~/code/infra/all_inkl`, `mailforwards.yml`), so

@@ -149,7 +149,7 @@ export const de = {
 			},
 			{
 				term: "Entwicklung",
-				text: "Öffentlich auf GitHub: jede Änderung ist dort nachvollziehbar. Code unter AGPL-3.0, Texte und Daten unter CC BY 4.0.",
+				text: "Öffentlich auf GitHub: jede Änderung ist dort nachvollziehbar. Code unter MIT-Lizenz, Texte und Daten unter CC BY 4.0.",
 			},
 			{
 				term: "Daten beim Besuch",
@@ -164,7 +164,7 @@ export const de = {
 		responsible: "Verantwortlich",
 		privacy: "Datenschutz",
 		email: "E-Mail",
-		license: "Code: AGPL-3.0 · Texte und Daten: CC BY 4.0",
+		license: "Code: MIT · Texte und Daten: CC BY 4.0",
 		source: "Quellcode auf GitHub",
 	},
 };
