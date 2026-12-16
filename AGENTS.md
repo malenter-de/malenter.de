@@ -113,6 +113,14 @@ the municipality, a party, a tourist office or a start-up.
 
 ## Before the site goes live
 
+**TODO(launch) — temporary: online but hidden (Kyell, 2026-12-16).** The
+site is live at https://malenter.de and is not to be found yet: every page
+says `noindex`, `robots.txt` turns every crawler away, search engines and
+AI agents alike, and the server sends `X-Robots-Tag`. At launch, in one
+commit: `prelaunch: false` in `src/data/site.ts`, the X-Robots-Tag block
+out of `public/.htaccess`, `src/pages/robots.txt.ts` back to the core's
+one line. `grep -rn "TODO(launch)"` finds every place.
+
 The landing page is a preview of the idea. The legal notice is a block in
 the footer (`src/layouts/Layout.astro`, facts in `src/data/site.ts`), by
 Kyell's decision (2026-12-16). The project is free and open source: the

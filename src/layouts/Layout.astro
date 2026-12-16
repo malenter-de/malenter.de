@@ -51,6 +51,8 @@ const menu = [t.sections.idea, t.sections.plans, t.sections.principles].map((sec
 <html lang={localeInfo[locale].htmlLang} data-area="arbosphere" data-default-theme="light">
 	<head>
 		<Head locale={locale} page={page} title={fullTitle} description={description} noindex={noindex} image={image}>
+			{/* TODO(launch): temporary noindex while site.prelaunch is true */}
+			{site.prelaunch && <meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />}
 			<slot name="head" />
 		</Head>
 	</head>

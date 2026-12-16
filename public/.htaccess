@@ -6,6 +6,14 @@
 
 ErrorDocument 404 /404.html
 
+# TODO(launch): TEMPORARY since 2026-12-16. Not launched yet
+# (site.prelaunch in src/data/site.ts): no search engine or AI crawler is
+# to index anything, pages, images and files alike. Remove this block at
+# launch, together with site.prelaunch.
+<IfModule mod_headers.c>
+	Header set X-Robots-Tag "noindex, nofollow, noarchive, noimageindex"
+</IfModule>
+
 # The addresses of an old site go here, one `Redirect 301 /old /new` each
 # (or `Redirect gone /old`), so that links and search results from before
 # still arrive. The smoke test asks every one of them.
