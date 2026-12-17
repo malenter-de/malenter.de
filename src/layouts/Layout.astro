@@ -41,18 +41,18 @@ const { description = t.meta.description } = Astro.props;
 const fullTitle = title ? `${title} – ${site.name}` : t.meta.title;
 const home = routes.home[locale];
 
-const menu = [t.sections.idea, t.sections.plans, t.sections.principles, t.sections.cooperation].map((section) => ({
-	href: `${home}#${section.id}`,
-	label: section.label,
-}));
+const menu = [t.sections.live, t.sections.idea, t.sections.plans, t.sections.principles, t.sections.cooperation].map(
+	(section) => ({
+		href: `${home}#${section.id}`,
+		label: section.label,
+	}),
+);
 ---
 
 <!doctype html>
 <html lang={localeInfo[locale].htmlLang} data-area="arbosphere" data-default-theme="light">
 	<head>
 		<Head locale={locale} page={page} title={fullTitle} description={description} noindex={noindex} image={image}>
-			{/* TODO(launch): temporary noindex while site.prelaunch is true */}
-			{site.prelaunch && <meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />}
 			<slot name="head" />
 		</Head>
 	</head>
@@ -99,6 +99,7 @@ const menu = [t.sections.idea, t.sections.plans, t.sections.principles, t.sectio
 					<p>{t.footer.responsible}: {site.owner}, {site.street}, {site.zip} {site.city}</p>
 					<p>{t.footer.email}: <a href={`mailto:${site.email}`}>{site.email}</a></p>
 					<p><a href={routes.privacy[locale]}>{t.footer.privacy}</a></p>
+					<p><a href={site.budget[locale]}>{t.footer.budget}</a></p>
 					<p><a href={site.github}>{t.footer.source}</a></p>
 					<p>{t.footer.license}</p>
 				</section>

@@ -4,15 +4,13 @@
 
 export const site = {
 	name: "Malenter",
-	// TODO(launch): TEMPORARY since 2026-12-16, by Kyell's decision. Online,
-	// but not yet to be found: every page says noindex, robots.txt turns
-	// every crawler away and public/.htaccess sends X-Robots-Tag. At launch
-	// set this to false and remove the X-Robots-Tag block from
-	// public/.htaccess (AGENTS.md, "Before the site goes live").
-	prelaunch: true,
 	place: "Malente",
 	region: "Schleswig-Holstein",
 	github: "https://github.com/malenter-de/malenter.de",
+	// The first application of the platform, live as a prototype since
+	// 2026-12-17; its code, and where mistakes in its figures are reported
+	budget: { de: "https://haushalt.malenter.de/", en: "https://haushalt.malenter.de/en/" },
+	platformGithub: "https://github.com/malenter-de/malenter_platform",
 	// The person responsible under § 5 DDG and § 18 MStV (the legal notice)
 	owner: "Kyell Jensen",
 	street: "Lindenweg 4",

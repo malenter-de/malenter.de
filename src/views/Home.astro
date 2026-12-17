@@ -36,8 +36,8 @@ const previewUrl = new URL(preview.src, Astro.site);
 		</h1>
 		<p class="lead">{t.hero.lede}</p>
 		<p class="actions">
-			<a class="arbo-btn arbo-btn-primary" href={`#${t.sections.plans.id}`}>{t.hero.cta}</a>
-			<a class="arbo-btn arbo-btn-secondary" href={site.github}>{t.principles.contribute.cta}</a>
+			<a class="arbo-btn arbo-btn-primary" href={site.budget[locale]}>{t.hero.cta}</a>
+			<a class="arbo-btn arbo-btn-secondary" href={`#${t.sections.plans.id}`}>{t.hero.ctaPlans}</a>
 		</p>
 	</section>
 
@@ -53,6 +53,43 @@ const previewUrl = new URL(preview.src, Astro.site);
 			/>
 		</figure>
 	</div>
+
+	<section class="wrap section" id={t.sections.live.id}>
+		<div class="live arbo-surface">
+			<div class="live-main">
+				<p class="hero-meta">
+					<span class="eyebrow">{t.live.label}</span>
+					<span class="status"><span class="dot" aria-hidden="true"></span>{t.live.status}</span>
+				</p>
+				<h2 class="display-lg">{t.live.statement}</h2>
+				<p class="lead">{t.live.text}</p>
+				<p class="actions">
+					<a class="arbo-btn arbo-btn-primary" href={site.budget[locale]}>{t.live.cta}</a>
+				</p>
+			</div>
+			<div class="live-side">
+				<div class="disclaimer" role="note">
+					<h3 class="display-md">{t.live.disclaimer.title}</h3>
+					<p>{t.live.disclaimer.text}</p>
+				</div>
+				<div class="feedback">
+					<h3 class="display-md">{t.live.feedback.title}</h3>
+					<p>{t.live.feedback.text}</p>
+					<p class="actions">
+						<a
+							class="arbo-btn arbo-btn-secondary"
+							href={`mailto:${site.email}?subject=${encodeURIComponent(t.live.feedback.mailSubject)}`}
+						>
+							{t.live.feedback.mail}
+						</a>
+						<a class="arbo-btn arbo-btn-secondary" href={`${site.platformGithub}/issues/new`}
+							>{t.live.feedback.issue}</a
+						>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
 
 	<section class="wrap section split" id={t.sections.idea.id}>
 		<div class="split-text">
@@ -389,6 +426,51 @@ const previewUrl = new URL(preview.src, Astro.site);
 }
 @media (max-width: 860px) {
 	.suggest {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.live {
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+	gap: 2rem 3.5rem;
+	padding: clamp(1.5rem, 4vw, 2.75rem);
+	border-left: 3px solid var(--area);
+}
+.live-main {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 1.1rem;
+}
+.live-main p,
+.live-main h2 {
+	margin: 0;
+}
+.live-side {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+.live-side h3 {
+	margin: 0 0 0.5rem;
+}
+.live-side p {
+	margin: 0;
+}
+.disclaimer {
+	padding: 1.25rem 1.4rem;
+	border-radius: var(--radius-box);
+	background: var(--area-soft);
+}
+.disclaimer h3 {
+	color: var(--area-text);
+}
+.feedback > p:not(.actions) {
+	color: var(--muted);
+	margin-bottom: 1rem;
+}
+@media (max-width: 960px) {
+	.live {
 		grid-template-columns: minmax(0, 1fr);
 	}
 }

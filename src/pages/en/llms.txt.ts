@@ -20,6 +20,14 @@ ${t.footer.note}
 
 ${t.principles.lede} ${site.github}
 
+## ${t.live.statement} (${t.live.status})
+
+${t.live.text} ${site.budget.en}
+
+${t.live.disclaimer.title}: ${t.live.disclaimer.text}
+
+${t.live.feedback.title} ${t.live.feedback.text} ${site.email}, ${site.platformGithub}/issues
+
 ## ${t.cooperation.statement}
 
 ${t.cooperation.paragraphs.join("\n\n")}
@@ -32,7 +40,9 @@ ${t.openly.items.map((item) => `- ${item.term}: ${item.text}`).join("\n")}
 
 ${t.footer.imprint}: ${site.owner}, ${site.street}, ${site.zip} ${site.city}, ${site.email}
 
-## ${t.sections.plans.label} (${t.plans.planned})
+## ${t.plans.statement}
+
+${t.plans.lede}
 
 ${plans}
 

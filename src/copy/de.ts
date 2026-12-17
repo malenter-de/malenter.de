@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau: Haushalt, Ratssitzungen, Termine, Beteiligung der Bürgerinnen und Bürger und Umweltdaten aus Malente – an einem Ort, kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt für Malente: Der Offene Haushalt der Gemeinde ist als erster Teil online, als Prototyp. Weitere Ideen – Ratssitzungen, Termine, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -17,75 +17,90 @@ export const de = {
 	tagline: "Offene Informationen für Malente",
 	// The start page's sections. An id is the jump target in the address ("/#idee").
 	sections: {
+		live: { id: "haushalt", label: "Haushalt" },
 		idea: { id: "idee", label: "Die Idee" },
-		plans: { id: "vorhaben", label: "Was entsteht" },
+		plans: { id: "ideen", label: "Roadmap" },
 		principles: { id: "grundsaetze", label: "Grundsätze" },
 		cooperation: { id: "zusammenarbeit", label: "Zusammenarbeit" },
 	},
 	hero: {
-		status: "Im Aufbau",
+		status: "Erster Teil online",
 		eyebrow: "Bad Malente-Gremsmühlen und die Dörfer ringsum",
 		titleLead: "Was in Malente passiert –",
 		titleAccent: "offen und verständlich.",
-		lede: "Malenter bündelt, was heute verstreut ist: den Haushalt der Gemeinde, die Ratssitzungen, die Termine im Ort und Daten über unsere Seen und unsere Umwelt. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
-		cta: "Was entsteht",
+		lede: "Malenter bereitet auf, was die Gemeinde und andere Stellen veröffentlichen, und bündelt es an einem Ort. Den Anfang macht der Haushalt der Gemeinde; Ratssitzungen, Termine und Daten über unsere Seen und unsere Umwelt sind als Ideen geplant. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
+		cta: "Zum Offenen Haushalt",
+		ctaPlans: "Ideen auf der Roadmap",
 		imageAlt: "Luftbild im Frühling: Seen, Wälder, Felder und Dörfer rund um Malente unter blauem Himmel",
 	},
+	live: {
+		label: "Jetzt online",
+		status: "Prototyp",
+		statement: "Der erste Teil ist online: der Offene Haushalt.",
+		text: "Auf haushalt.malenter.de lassen sich Einnahmen und Ausgaben der Gemeinde über die Haushaltsjahre hinweg ansehen: als Grafik, mit Erläuterungen und einem Glossar, das die Fachbegriffe in einem Satz erklärt. Alle Zahlen gibt es auch als offene Daten zum Herunterladen und über eine dokumentierte Schnittstelle (API).",
+		cta: "haushalt.malenter.de öffnen",
+		disclaimer: {
+			title: "Bitte beachten: noch ein Prototyp",
+			text: "Die Zahlen werden automatisch aus den veröffentlichten Haushaltsplänen der Gemeinde gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Werte können falsch oder unvollständig sein. Verbindlich sind allein die Haushaltspläne der Gemeinde, auf die das Portal jeweils verweist.",
+		},
+		feedback: {
+			title: "Fehler gefunden? Wir freuen uns über Rückmeldung.",
+			text: "Ihnen ist ein falscher Wert aufgefallen, eine Erklärung ist unklar, oder Sie haben eine Idee, was das Portal noch zeigen sollte? Schreiben Sie uns. Jeder Hinweis, jede Korrektur und jede Anregung macht den Offenen Haushalt besser.",
+			mail: "Rückmeldung per E-Mail",
+			mailSubject: "Rückmeldung zum Offenen Haushalt",
+			issue: "Fehler auf GitHub melden",
+		},
+	},
 	idea: {
-		statement: "Vieles ist öffentlich – aber kaum zu finden.",
+		statement: "Vieles ist öffentlich – aber verstreut.",
 		paragraphs: [
-			"Haushaltspläne liegen als lange PDF-Dateien im Ratsinformationssystem. Termine, Beschlüsse und Neuigkeiten verteilen sich auf Aushänge, Bezahlzeitungen und Facebook-Gruppen. Wer wissen will, was im Ort entschieden wird, muss suchen.",
-			"Und wo Daten offen vorliegen, etwa zu Wasserständen oder zur Trinkwasserqualität, fehlt meist die Erklärung: Was bedeutet dieser Wert, womit lässt er sich vergleichen, ist er gut oder schlecht?",
+			"Die Gemeinde veröffentlicht vieles: Haushaltspläne, Sitzungsunterlagen und Beschlüsse stehen im Ratsinformationssystem, vollständig und in der Form, die das Gesetz vorsieht. Termine und Neuigkeiten aus dem Ort verteilen sich dazu auf Aushänge, Zeitungen und Gruppen in sozialen Netzwerken. Wer sich einen Überblick verschaffen möchte, braucht etwas Zeit.",
+			"Und wo Daten offen vorliegen, etwa zu Wasserständen oder zur Trinkwasserqualität, hilft oft eine Einordnung: Was bedeutet dieser Wert, und womit lässt er sich vergleichen?",
 		],
 		imageAlt: "Verschneite Häuser und Gärten zwischen zwei Seen, aus der Luft im Winter",
 	},
 	plans: {
-		statement: "Sieben Dinge, an einem Ort.",
-		lede: "Die Seite wächst Schritt für Schritt. Das ist der Plan:",
-		planned: "geplant",
+		statement: "Weitere Ideen auf der Roadmap.",
+		lede: "Malenter wächst Schritt für Schritt. Diese Ideen stehen auf der Roadmap. Noch ist keine davon umgesetzt, und was davon wann und in welcher Form entsteht, ist offen. Ihre Rückmeldungen entscheiden mit.",
+		planned: "Idee",
 		items: [
-			{
-				label: "Haushalt",
-				title: "Offener Haushalt",
-				text: "Auf haushalt.malenter.de: Einnahmen und Ausgaben der Gemeinde über alle Haushaltsjahre, verständlich aufbereitet, als Grafik und mit Erläuterung, wohin das Geld fließt. Alle Zahlen auch als offene Daten, zum Herunterladen und über eine moderne Schnittstelle (API).",
-			},
 			{
 				label: "Wahlen",
 				title: "Wahlergebnisse",
-				text: "Auf wahlen.malenter.de: die Ergebnisse jeder Wahl seit 2020 für Malente, auf allen Ebenen von der Gemeinde über Kreis und Land bis zu Bund und Europa. Übersichtlich, vergleichbar über die Jahre und als offene Daten mit Schnittstelle (API).",
+				text: "Etwa auf wahlen.malenter.de: die Ergebnisse jeder Wahl seit 2020 für Malente, auf allen Ebenen von der Gemeinde über Kreis und Land bis zu Bund und Europa. Übersichtlich, vergleichbar über die Jahre und als offene Daten mit Schnittstelle (API).",
 			},
 			{
 				label: "Rat",
-				title: "Ratssitzungen und Protokolle",
-				text: "Sitzungen von Gemeindevertretung und Ausschüssen leichter zugänglich machen: vorab verständlich erklärt, was auf der Tagesordnung steht, hinterher Beschlüsse und Protokolle kurz zusammengefasst. Wir setzen uns für eine Geschäftsordnung ein, die Livestreams und veröffentlichte Aufzeichnungen der Sitzungen erlaubt.",
+				title: "Ratssitzungen und Beschlüsse",
+				text: "Sitzungen von Gemeindevertretung und Ausschüssen leichter zugänglich machen: vorab verständlich erklärt, was auf der Tagesordnung steht, hinterher die Beschlüsse sachlich zusammengefasst, jeweils mit Verweis auf die offiziellen Unterlagen im Ratsinformationssystem.",
 			},
 			{
 				label: "Kalender",
 				title: "Malenter Kalender",
-				text: "Sitzungen, Veranstaltungen und Fristen aus Malente und den Dörfern in einem Kalender. Wir sammeln Termine aus öffentlichen Quellen, eine KI schlägt sie vor, und ein Mensch prüft jeden Eintrag, bevor er erscheint. Zum Abonnieren auf dem eigenen Telefon: getrennt nach Politik und Rathaus, nach Veranstaltungen und für jedes Dorf.",
+				text: "Sitzungen, Veranstaltungen und Fristen aus Malente und den Dörfern in einem Kalender. Termine aus öffentlichen Quellen, von einer KI vorgeschlagen und von einem Menschen geprüft, bevor sie erscheinen. Zum Abonnieren auf dem eigenen Telefon: getrennt nach Politik und Rathaus, nach Veranstaltungen und für jedes Dorf.",
 			},
 			{
 				label: "Stimmen",
 				title: "Stimmen aus der Malenter Politik",
-				text: "Beiträge aus Fraktionen, Gemeindevertretung und Bürgerschaft im Blog-Format, nebeneinander und für alle Seiten offen.",
+				text: "Raum für Beiträge aller Fraktionen, aus der Gemeindevertretung und aus der Bürgerschaft, im Blog-Format: gleichberechtigt nebeneinander und für alle Seiten offen.",
 			},
 		],
 		participation: {
 			label: "Beteiligung",
 			title: "Beteiligung der Bürgerinnen und Bürger",
-			text: "Zu einzelnen Themen informieren wir ausführlich, mit Quellen und den Argumenten aller Seiten. Bürgerinnen und Bürger können ihre Meinung sagen, an Abstimmungen teilnehmen und Anliegen mit ihrer Unterschrift unterstützen. Die Ergebnisse übergeben wir an die Gemeindevertretung.",
-			note: "Malenter hat keine Entscheidungsmacht und will keine: Entschieden wird weiter in der Gemeindevertretung. Die Plattform macht hörbar, was die Menschen im Ort bewegt, und bringt es dorthin, wo entschieden wird.",
+			text: "Zu einzelnen Themen ausgewogen informieren, mit Quellen und den Argumenten aller Seiten. Dazu die Möglichkeit, eine Meinung zu äußern, an Umfragen teilzunehmen und Anliegen zu unterstützen. Die Ergebnisse wären öffentlich und stünden allen offen, auch der Gemeindevertretung.",
+			note: "Malenter hat keine Entscheidungsmacht und will keine: Entschieden wird in der Gemeindevertretung, und das ist gut so. Beteiligung auf malenter.de wäre eine Ergänzung zu den bestehenden Wegen, kein Ersatz.",
 		},
 		data: {
 			label: "Umwelt & offene Daten",
 			title: "Umweltdaten aus der Region, mit Erklärung",
-			text: "Auf umwelt.malenter.de: Gewässer und Seewasserstände, Trinkwasser, Biodiversität, Klima und alles weitere, was hier vor Ort zählt. Ein offenes Datenportal mit Schnittstelle (API) und Downloads, und zugleich schön und verständlich aufbereitet: woher jeder Datensatz kommt, was er misst und wie man ihn einordnet. Denn eine Zahl ohne Zusammenhang hilft niemandem.",
+			text: "Etwa auf umwelt.malenter.de: Gewässer und Seewasserstände, Trinkwasser, Biodiversität, Klima und alles weitere, was hier vor Ort zählt. Ein offenes Datenportal mit Schnittstelle (API) und Downloads, und zugleich schön und verständlich aufbereitet: woher jeder Datensatz kommt, was er misst und wie man ihn einordnet. Denn eine Zahl ohne Zusammenhang hilft niemandem.",
 			imageAlt: "Ein Eisvogel sitzt auf einem Schilfhalm vor einem verschneiten Steg am Wasser",
 		},
 	},
 	suggest: {
 		title: "Was fehlt Ihnen?",
-		text: "Sie suchen eine Information über Malente und finden sie nicht? Daten liegen nur als PDF, auf Papier oder gar nicht öffentlich vor? Oder Sie haben eine Idee, was auf malenter.de noch entstehen sollte? Schreiben Sie uns. Ihre Hinweise bestimmen mit, was als Nächstes kommt.",
+		text: "Sie suchen eine Information über Malente und finden sie nicht? Oder Sie haben eine Idee, was auf malenter.de noch entstehen sollte? Schreiben Sie uns. Ihre Hinweise bestimmen mit, was als Nächstes kommt.",
 		mail: "Vorschlag per E-Mail",
 		mailSubject: "Vorschlag für malenter.de",
 		issue: "Vorschlag auf GitHub",
@@ -100,7 +115,7 @@ export const de = {
 			},
 			{
 				title: "Open Source und Open Data",
-				text: "Der gesamte Code ist freie Software auf GitHub. Die aufbereiteten Daten gibt es als Download und über moderne, dokumentierte Schnittstellen (APIs), frei zum Weiterverwenden, auch für andere Gemeinden, für Forschung und für eigene Anwendungen.",
+				text: "Der gesamte Code ist freie Software auf GitHub. Die aufbereiteten Daten gibt es als Download und über dokumentierte Schnittstellen (APIs), frei zum Weiterverwenden, auch für andere Gemeinden, für Forschung und für eigene Anwendungen.",
 			},
 			{
 				title: "Kostenlos und werbefrei",
@@ -108,7 +123,7 @@ export const de = {
 			},
 			{
 				title: "Unabhängig und überparteilich",
-				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein gemeinnütziges Projekt von Malenterinnen und Malentern für Malenterinnen und Malenter.",
+				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein gemeinnütziges Projekt von Malenterinnen und Malentern für Malenterinnen und Malenter. Wir bewerten keine Entscheidungen und geben keine politischen Empfehlungen: Wir bereiten auf, was öffentlich ist, damit sich alle selbst ein Bild machen können.",
 			},
 		],
 		contribute: {
@@ -118,22 +133,22 @@ export const de = {
 		},
 	},
 	cooperation: {
-		statement: "Eine Lücke schließen – und dann Platz machen.",
+		statement: "Ergänzen – und gern Platz machen.",
 		paragraphs: [
-			"Malenter gibt es, weil heute eine Lücke besteht: Der Haushalt erscheint nur als PDF, Beschlüsse stecken im Ratsinformationssystem, Daten stehen ohne Erklärung im Netz. Eine PDF-Datei ist für Bürgerinnen und Bürger mühsam zu lesen und für Computer kaum auszuwerten.",
-			"Jeder Teil der Plattform ist deshalb als Übergang gedacht. Sobald die Gemeinde oder ein anderer öffentlicher Träger etwas selbst offen, maschinenlesbar und verständlich anbietet, verweisen wir dorthin und stellen unseren Teil ein. Das wäre für uns der größte Erfolg.",
+			"Die Gemeinde veröffentlicht Haushalt, Beschlüsse und viele Daten bereits. Malenter setzt darauf auf: Wir bereiten diese Veröffentlichungen zusätzlich so auf, dass man sie am Bildschirm schnell überblickt und dass auch Computer sie auswerten können.",
+			"Jeder Teil der Plattform ist deshalb als Ergänzung gedacht. Bietet die Gemeinde oder ein anderer öffentlicher Träger etwas Vergleichbares selbst an, verweisen wir gern dorthin und stellen unseren Teil ein. Das wäre für uns ein schöner Erfolg.",
 		],
 		offer: {
 			title: "Offen für Zusammenarbeit",
-			text: "Mit der Gemeinde Malente, dem Kreis Ostholstein und anderen öffentlichen Trägern arbeiten wir gern zusammen. Wir helfen dabei, Ideen, Code und Daten aus malenter.de in öffentliche digitale Angebote zu übernehmen. Die offenen Lizenzen machen das ohne Hürden möglich.",
+			text: "Mit der Gemeinde Malente, dem Kreis Ostholstein und anderen öffentlichen Trägern arbeiten wir gern zusammen, wo das gewünscht ist. Ideen, Code und Daten aus malenter.de dürfen frei übernommen werden; die offenen Lizenzen machen das ohne Hürden möglich.",
 		},
 	},
 	openly: {
 		title: "Offen gelegt: wo und wie wir arbeiten",
 		items: [
 			{
-				term: "Website",
-				text: "Statische Seiten, gebaut mit Astro, gehostet bei ALL-INKL.COM in Deutschland.",
+				term: "Websites",
+				text: "Diese Seite und der Offene Haushalt sind statische Seiten, gebaut mit Astro und gehostet bei ALL-INKL.COM in Deutschland.",
 			},
 			{
 				term: "Domain und DNS",
@@ -145,7 +160,7 @@ export const de = {
 			},
 			{
 				term: "Künstliche Intelligenz",
-				text: "Wo eine KI hilft, etwa beim Vorschlagen von Terminen, prüft ein Mensch das Ergebnis, bevor es erscheint. Wir sagen dazu, wo KI im Einsatz ist.",
+				text: "Wo künftig eine KI hilft, etwa beim Vorschlagen von Terminen, prüft ein Mensch das Ergebnis, bevor es erscheint. Wir sagen dazu, wo KI im Einsatz ist.",
 			},
 			{
 				term: "Entwicklung",
@@ -159,12 +174,13 @@ export const de = {
 	},
 	footer: {
 		note: "Malenter ist ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",
-		status: "Stand: Dezember 2026 · die Seite wird gerade gebaut",
+		status: "Stand: Dezember 2026 · der Offene Haushalt ist online, weitere Teile sind Ideen",
 		imprint: "Impressum",
 		responsible: "Verantwortlich",
 		privacy: "Datenschutz",
 		email: "E-Mail",
 		license: "Code: MIT · Texte und Daten: CC BY 4.0",
+		budget: "Offener Haushalt: haushalt.malenter.de (Prototyp)",
 		source: "Quellcode auf GitHub",
 	},
 };

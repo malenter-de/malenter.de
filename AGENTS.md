@@ -140,18 +140,24 @@ the municipality, a party, a tourist office or a start-up.
   (Bürgerentscheid).
 - **Independent and non-partisan in tone**: the page names no party and
   blames no one. A non-profit body loses that status by taking sides.
+  Nothing on it may read as criticism of the administration or the
+  council, as advocacy for a political demand or as stirring opinion: it
+  says what the municipality already publishes, and adds to it (Kyell,
+  2026-12-18). A mistake in a figure is the project's, never the source's.
 
-## Before the site goes live
+## Launched
 
-**TODO(launch) — temporary: online but hidden (Kyell, 2026-12-16).** The
-site is live at https://malenter.de and is not to be found yet: every page
-says `noindex`, `robots.txt` turns every crawler away, search engines and
-AI agents alike, and the server sends `X-Robots-Tag`. At launch, in one
-commit: `prelaunch: false` in `src/data/site.ts`, the X-Robots-Tag block
-out of `public/.htaccess`, `src/pages/robots.txt.ts` back to the core's
-one line. `grep -rn "TODO(launch)"` finds every place.
+**Launched on 2026-12-18 (Kyell):** every page may be indexed, by search
+engines and AI agents alike; `robots.txt` is the core's, and nothing sends
+`noindex` or `X-Robots-Tag`. The open budget at `haushalt.malenter.de` is
+the first application and went public the same day, still a prototype: the
+landing page links it first, says its figures may be wrong, and asks for
+corrections (mail, or an issue in `malenter_platform`). Every other part is
+labelled an idea on the roadmap until it is online. The privacy statement
+covers `haushalt.malenter.de` too, as long as it is a static site that
+processes nothing more than this one.
 
-The landing page is a preview of the idea. The legal notice is a block in
+The landing page presents the open budget and the ideas behind it. The legal notice is a block in
 the footer (`src/layouts/Layout.astro`, facts in `src/data/site.ts`), by
 Kyell's decision (2026-12-16). The project is free and open source: the
 repository is public on GitHub, contributions come through it, the code

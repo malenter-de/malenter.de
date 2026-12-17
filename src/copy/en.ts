@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-profit open-source project in the making: the budget, council meetings, local dates, residents' participation and environmental data of Malente – in one place, free of charge and clearly explained.",
+			"An independent, non-profit open-source project for Malente: the municipality's open budget is online as the first part, as a prototype. Further ideas – council meetings, local dates, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -18,75 +18,90 @@ export const en: Copy = {
 	},
 	tagline: "Open information for Malente",
 	sections: {
+		live: { id: "budget", label: "Budget" },
 		idea: { id: "idea", label: "The idea" },
-		plans: { id: "plans", label: "What is coming" },
+		plans: { id: "ideas", label: "Roadmap" },
 		principles: { id: "principles", label: "Principles" },
 		cooperation: { id: "cooperation", label: "Cooperation" },
 	},
 	hero: {
-		status: "In the making",
+		status: "First part online",
 		eyebrow: "Bad Malente-Gremsmühlen and the villages around it",
 		titleLead: "What happens in Malente –",
 		titleAccent: "open and easy to follow.",
-		lede: "Malenter brings together what is scattered today: the municipal budget, the council meetings, the local calendar and data about our lakes and our environment. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
-		cta: "What is coming",
+		lede: "Malenter prepares what the municipality and other bodies publish and brings it together in one place. The municipal budget comes first; council meetings, local dates and data about our lakes and our environment are planned as ideas. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
+		cta: "Open budget",
+		ctaPlans: "Ideas on the roadmap",
 		imageAlt: "Aerial view in spring: lakes, woods, fields and villages around Malente under a blue sky",
 	},
+	live: {
+		label: "Online now",
+		status: "Prototype",
+		statement: "The first part is online: the open budget.",
+		text: "On haushalt.malenter.de you can look at the municipality's income and spending across the budget years: as charts, with explanations and a glossary that explains each technical term in a sentence. Every figure is also available as open data, to download and through a documented API.",
+		cta: "Open haushalt.malenter.de",
+		disclaimer: {
+			title: "Please note: still a prototype",
+			text: "The figures are read and checked automatically from the budget plans the municipality publishes. We can make mistakes in doing so: individual values may be wrong or incomplete. Only the municipality's budget plans are authoritative, and the portal points to them throughout.",
+		},
+		feedback: {
+			title: "Found a mistake? We are glad to hear from you.",
+			text: "Noticed a wrong value, found an explanation unclear, or have an idea for what the portal should show next? Write to us. Every hint, correction and suggestion makes the open budget better.",
+			mail: "Feedback by e-mail",
+			mailSubject: "Feedback on the open budget",
+			issue: "Report a mistake on GitHub",
+		},
+	},
 	idea: {
-		statement: "Much of it is public – but hard to find.",
+		statement: "Much of it is public – but spread out.",
 		paragraphs: [
-			"Budgets sit in the council information system as long PDF files. Dates, decisions and news are spread across notice boards, paywalled newspapers and Facebook groups. Anyone who wants to know what is being decided locally has to go looking.",
-			"And where data is openly available, on water levels or drinking water quality for instance, the explanation is usually missing: what does this value mean, what can it be compared with, is it good or bad?",
+			"The municipality publishes a great deal: budget plans, meeting papers and decisions are in the council information system, complete and in the form the law provides for. Local dates and news are spread across notice boards, newspapers and social media groups as well. Getting an overview takes some time.",
+			"And where data is openly available, on water levels or drinking water quality for instance, some context often helps: what does this value mean, and what can it be compared with?",
 		],
 		imageAlt: "Snow-covered houses and gardens between two lakes, seen from the air in winter",
 	},
 	plans: {
-		statement: "Seven things, in one place.",
-		lede: "The site grows step by step. This is the plan:",
-		planned: "planned",
+		statement: "More ideas on the roadmap.",
+		lede: "Malenter grows step by step. These ideas are on the roadmap. None of them is built yet, and what comes of them, when and in what form, is open. Your feedback helps decide.",
+		planned: "Idea",
 		items: [
-			{
-				label: "Budget",
-				title: "Open budget",
-				text: "On haushalt.malenter.de: the municipality's income and spending across every budget year, clearly presented, as charts and with an explanation of where the money goes. Every figure also as open data, to download and through a modern API.",
-			},
 			{
 				label: "Elections",
 				title: "Election results",
-				text: "On wahlen.malenter.de: the results of every election since 2020 for Malente, at every level from the municipality through district and state to federal and European. Clear, comparable over the years and as open data with an API.",
+				text: "For instance on wahlen.malenter.de: the results of every election since 2020 for Malente, at every level from the municipality through district and state to federal and European. Clear, comparable over the years and as open data with an API.",
 			},
 			{
 				label: "Council",
-				title: "Council meetings and minutes",
-				text: "Making the meetings of the municipal council and its committees easier to follow: what is on the agenda, explained clearly in advance, and decisions and minutes briefly summarised afterwards. We push for standing orders that allow the meetings to be streamed live and recordings to be published.",
+				title: "Council meetings and decisions",
+				text: "Making the meetings of the municipal council and its committees easier to follow: what is on the agenda, explained clearly in advance, and the decisions summarised factually afterwards, each with a link to the official papers in the council information system.",
 			},
 			{
 				label: "Calendar",
 				title: "Malenter calendar",
-				text: "Meetings, events and deadlines from Malente and its villages in one calendar. We gather dates from public sources, an AI suggests them, and a person checks every entry before it appears. To subscribe to on your phone: separately for politics and the town hall, for events, and for each village.",
+				text: "Meetings, events and deadlines from Malente and its villages in one calendar. Dates from public sources, suggested by an AI and checked by a person before they appear. To subscribe to on your phone: separately for politics and the town hall, for events, and for each village.",
 			},
 			{
 				label: "Voices",
 				title: "Voices from local politics",
-				text: "Contributions from the parties, the council and residents in a blog format, side by side and open to every side.",
+				text: "Room for contributions from every parliamentary group, from the council and from residents, in a blog format: side by side on equal terms and open to every side.",
 			},
 		],
 		participation: {
 			label: "Participation",
 			title: "Residents' participation",
-			text: "On single topics we inform thoroughly, with sources and the arguments of every side. Residents can give their opinion, take part in polls and back concerns with their signature. We hand the results over to the municipal council.",
-			note: "Malenter has no power to decide and wants none: decisions stay with the municipal council. The platform makes heard what moves people locally and carries it to where decisions are made.",
+			text: "Informing in a balanced way on single topics, with sources and the arguments of every side. Along with that, a way to give an opinion, take part in surveys and support concerns. The results would be public and open to everyone, the municipal council included.",
+			note: "Malenter has no power to decide and wants none: decisions are made by the municipal council, and rightly so. Participation on malenter.de would add to the existing ways, not replace them.",
 		},
 		data: {
 			label: "Environment & open data",
 			title: "Environmental data from the region, explained",
-			text: "On umwelt.malenter.de: waters and lake levels, drinking water, biodiversity, climate and whatever else matters here locally. An open data portal with an API and downloads, and at the same time a clear and attractive presentation: where each dataset comes from, what it measures and how to read it. A number without context helps no one.",
+			text: "For instance on umwelt.malenter.de: waters and lake levels, drinking water, biodiversity, climate and whatever else matters here locally. An open data portal with an API and downloads, and at the same time a clear and attractive presentation: where each dataset comes from, what it measures and how to read it. A number without context helps no one.",
 			imageAlt: "A kingfisher perched on a reed stem in front of a snow-covered jetty by the water",
 		},
 	},
 	suggest: {
 		title: "What are you missing?",
-		text: "Looking for information about Malente and cannot find it? Data that exists only as a PDF, on paper or not publicly at all? Or an idea for what malenter.de should offer next? Write to us. Your suggestions help decide what comes next.",
+		text: "Looking for information about Malente and cannot find it? Or an idea for what malenter.de should offer next? Write to us. Your suggestions help decide what comes next.",
 		mail: "Suggest by e-mail",
 		mailSubject: "Suggestion for malenter.de",
 		issue: "Suggest on GitHub",
@@ -101,7 +116,7 @@ export const en: Copy = {
 			},
 			{
 				title: "Open source and open data",
-				text: "All of the code is free software on GitHub. The prepared data comes as downloads and through modern, documented APIs, free to reuse, by other municipalities, by research and in applications of your own.",
+				text: "All of the code is free software on GitHub. The prepared data comes as downloads and through documented APIs, free to reuse, by other municipalities, by research and in applications of your own.",
 			},
 			{
 				title: "Free of charge, no adverts",
@@ -109,7 +124,7 @@ export const en: Copy = {
 			},
 			{
 				title: "Independent and non-partisan",
-				text: "Not a service of the municipality or of any party, but a non-profit project by people from Malente for people from Malente.",
+				text: "Not a service of the municipality or of any party, but a non-profit project by people from Malente for people from Malente. We do not judge decisions and give no political recommendations: we prepare what is public, so that everyone can form their own view.",
 			},
 		],
 		contribute: {
@@ -119,22 +134,22 @@ export const en: Copy = {
 		},
 	},
 	cooperation: {
-		statement: "Closing a gap – and then making way.",
+		statement: "Adding to what exists – and gladly making way.",
 		paragraphs: [
-			"Malenter exists because there is a gap today: the budget is published only as a PDF, decisions sit in the council information system, data is online without explanation. A PDF is tedious for residents to read and next to useless for computers to process.",
-			"Every part of the platform is therefore meant as a bridge. As soon as the municipality or another public body offers something itself, openly, machine-readably and clearly explained, we link to it and retire our part. That would be our greatest success.",
+			"The municipality already publishes its budget, its decisions and much of its data. Malenter builds on that: we additionally prepare these publications so that they are quick to take in on screen and can be processed by computers too.",
+			"Every part of the platform is therefore meant as an addition. Should the municipality or another public body offer something comparable itself, we will gladly link to it and retire our part. That would be a fine success for us.",
 		],
 		offer: {
 			title: "Open to cooperation",
-			text: "We are glad to work with the municipality of Malente, the district of Ostholstein and other public bodies, and we help to carry ideas, code and data from malenter.de over into public digital services. The open licences make that possible without obstacles.",
+			text: "We are glad to work with the municipality of Malente, the district of Ostholstein and other public bodies, wherever that is wanted. Ideas, code and data from malenter.de may be taken over freely; the open licences make that possible without obstacles.",
 		},
 	},
 	openly: {
 		title: "In the open: where and how we work",
 		items: [
 			{
-				term: "Website",
-				text: "Static pages built with Astro, hosted by ALL-INKL.COM in Germany.",
+				term: "Websites",
+				text: "This site and the open budget are static pages built with Astro and hosted by ALL-INKL.COM in Germany.",
 			},
 			{
 				term: "Domain and DNS",
@@ -146,7 +161,7 @@ export const en: Copy = {
 			},
 			{
 				term: "Artificial intelligence",
-				text: "Where an AI helps, for instance in suggesting dates, a person checks the result before it appears. We say where AI is in use.",
+				text: "Where an AI is to help in future, for instance in suggesting dates, a person checks the result before it appears. We say where AI is in use.",
 			},
 			{
 				term: "Development",
@@ -160,12 +175,13 @@ export const en: Copy = {
 	},
 	footer: {
 		note: "Malenter is an independent, non-profit open-source project in the making. It is not a service of the municipality of Malente.",
-		status: "As of December 2026 · the site is being built",
+		status: "As of December 2026 · the open budget is online, further parts are ideas",
 		imprint: "Legal notice",
 		responsible: "Responsible",
 		privacy: "Privacy",
 		email: "E-mail",
 		license: "Code: MIT · texts and data: CC BY 4.0",
+		budget: "Open budget: haushalt.malenter.de (prototype)",
 		source: "Source code on GitHub",
 	},
 };
