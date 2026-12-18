@@ -4,7 +4,7 @@
 	"version": "0.0.1",
 	"private": true,
 	"license": "MIT",
-	"packageManager": "pnpm@12.24.0",
+	"packageManager": "pnpm@12.29.0",
 	"scripts": {
 		"dev": "astro dev",
 		"build": "astro build && node scripts/build-htaccess.mjs",
@@ -17,8 +17,8 @@
 		"astro": "astro"
 	},
 	"dependencies": {
-		"astro": "^7.4.2",
-		"sharp": "^0.35.5"
+		"astro": "^7.5.0",
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
@@ -35,7 +35,7 @@
 	"devEngines": {
 		"runtime": {
 			"name": "node",
-			"version": "26.13.0",
+			"version": "26.15.0",
 			"onFail": "download"
 		}
 	}
