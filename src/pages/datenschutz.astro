@@ -61,12 +61,20 @@ import Layout from "../layouts/Layout.astro";
 		ausschließlich vom eigenen Server; beim Aufruf wird keine Verbindung zu anderen Anbietern aufgebaut.
 	</p>
 
-	<h2>5. Hell- und Dunkelmodus</h2>
+	<h2>5. Gemerkte Einstellungen</h2>
 	<p>
-		Wenn Sie mit dem Schalter im Kopf der Seite zwischen heller und dunkler Ansicht wechseln, speichert Ihr Browser
-		diese Wahl lokal im <code>localStorage</code> unter dem Schlüssel <code>theme</code>. Die Angabe verlässt Ihr Gerät
-		nicht und wird nicht an uns übertragen. Sie ist für die von Ihnen gewünschte Darstellung unbedingt erforderlich (§
-		25 Abs. 2 Nr. 2 TDDDG). Sie können sie jederzeit über die Einstellungen Ihres Browsers löschen.
+		Wenn Sie eine Darstellung selbst umschalten, merkt sich Ihr Browser diese Wahl in seinem lokalen Speicher (<code
+			>localStorage</code
+		>), für jede der beiden Adressen getrennt:
+	</p>
+	<ul>
+		<li><code>theme</code> – helle oder dunkle Ansicht (malenter.de und haushalt.malenter.de)</li>
+		<li><code>picture</code> – Kreis oder Balken als Form der Grafik (nur haushalt.malenter.de)</li>
+	</ul>
+	<p>
+		Ohne Umschalten wird nichts gespeichert. Die Angaben verlassen Ihr Gerät nicht und werden nicht an uns übertragen.
+		Sie sind für die von Ihnen gewünschte Darstellung unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie bleiben, bis
+		Sie sie über die Einstellungen Ihres Browsers löschen.
 	</p>
 
 	<h2>6. Links zu GitHub</h2>

@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, gemeinnütziges Open-Source-Projekt für Malente: Der Offene Haushalt der Gemeinde ist als erster Teil online, als Prototyp. Weitere Ideen – Ratssitzungen, Termine, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, nicht kommerzielles Open-Source-Projekt für Malente: Der Offene Haushalt der Gemeinde ist als erster Teil online, als Prototyp. Weitere Ideen – Ratssitzungen, Termine, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -37,11 +37,11 @@ export const de = {
 		label: "Jetzt online",
 		status: "Prototyp",
 		statement: "Der erste Teil ist online: der Offene Haushalt.",
-		text: "Auf haushalt.malenter.de lassen sich Einnahmen und Ausgaben der Gemeinde über die Haushaltsjahre hinweg ansehen: als Grafik, mit Erläuterungen und einem Glossar, das die Fachbegriffe in einem Satz erklärt. Alle Zahlen gibt es auch als offene Daten zum Herunterladen und über eine dokumentierte Schnittstelle (API).",
+		text: "Auf haushalt.malenter.de lassen sich Einnahmen und Ausgaben der Gemeinde über die Haushaltsjahre hinweg ansehen, geplant und tatsächlich: als Grafik, mit Erläuterungen und einem Glossar, das die Fachbegriffe in einem Satz erklärt. Alle Zahlen gibt es auch als offene Daten zum Herunterladen und über eine dokumentierte Schnittstelle (API).",
 		cta: "haushalt.malenter.de öffnen",
 		disclaimer: {
 			title: "Bitte beachten: noch ein Prototyp",
-			text: "Die Zahlen werden automatisch aus den veröffentlichten Haushaltsplänen der Gemeinde gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Werte können falsch oder unvollständig sein. Verbindlich sind allein die Haushaltspläne der Gemeinde, auf die das Portal jeweils verweist.",
+			text: "Die Zahlen werden automatisch aus den veröffentlichten Haushaltsplänen, Nachtragshaushalten und Jahresabschlüssen der Gemeinde gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Werte können falsch oder unvollständig sein. Verbindlich sind allein diese Dokumente der Gemeinde, auf die das Portal jeweils verweist.",
 		},
 		feedback: {
 			title: "Fehler gefunden? Wir freuen uns über Rückmeldung.",
@@ -123,7 +123,7 @@ export const de = {
 			},
 			{
 				title: "Unabhängig und überparteilich",
-				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein gemeinnütziges Projekt von Malenterinnen und Malentern für Malenterinnen und Malenter. Wir bewerten keine Entscheidungen und geben keine politischen Empfehlungen: Wir bereiten auf, was öffentlich ist, damit sich alle selbst ein Bild machen können.",
+				text: "Kein Angebot der Gemeinde und keiner Partei, sondern ein nicht kommerzielles Projekt von Malenterinnen und Malentern für Malenterinnen und Malenter. Wir bewerten keine Entscheidungen und geben keine politischen Empfehlungen: Wir bereiten auf, was öffentlich ist, damit sich alle selbst ein Bild machen können.",
 			},
 		],
 		contribute: {
@@ -173,11 +173,13 @@ export const de = {
 		],
 	},
 	footer: {
-		note: "Malenter ist ein unabhängiges, gemeinnütziges Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",
+		note: "Malenter ist ein unabhängiges, nicht kommerzielles Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",
 		status: "Stand: Dezember 2026 · der Offene Haushalt ist online, weitere Teile sind Ideen",
 		imprint: "Impressum",
 		responsible: "Verantwortlich",
 		privacy: "Datenschutz",
+		accessibility: "Barrierefreiheit",
+		imprintPage: "Impressum als eigene Seite",
 		email: "E-Mail",
 		license: "Code: MIT · Texte und Daten: CC BY 4.0",
 		budget: "Offener Haushalt: haushalt.malenter.de (Prototyp)",

@@ -49,7 +49,9 @@ ${plans}
 ## Pages
 
 - [Start page](${url(routes.home.en)})
+- [Legal notice](${url(routes.imprint.en)})
 - [Privacy](${url(routes.privacy.en)})
+- [Accessibility](${url(routes.accessibility.en)})
 - [Deutsche Fassung dieses Textes](${url("/llms.txt")})
 `;
 

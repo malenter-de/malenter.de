@@ -51,7 +51,9 @@ ${plans}
 ## Seiten
 
 - [Startseite](${url(routes.home.de)})
+- [Impressum](${url(routes.imprint.de)})
 - [Datenschutz](${url(routes.privacy.de)})
+- [Barrierefreiheit](${url(routes.accessibility.de)})
 - [English version of this text](${url(`${routes.home.en}llms.txt`)})
 `;
 

@@ -1,0 +1,57 @@
+---
+// German: the accessibility statement for the landing page and the open budget.
+// Voluntary: neither site falls under a legal duty to publish one. It says
+// what was checked and what was not; a new check or a new gap changes it.
+// The English version is src/pages/en/accessibility.astro.
+import { site } from "../data/site";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+	locale="de"
+	page="accessibility"
+	title="Barrierefreiheit"
+	description="Wie zugänglich malenter.de und haushalt.malenter.de sind, was noch fehlt und wohin Sie Hürden melden können."
+>
+	<h1>Barrierefreiheit</h1>
+
+	<p>
+		Malenter soll für alle nutzbar sein. Diese Erklärung gilt für malenter.de und den Offenen Haushalt unter
+		haushalt.malenter.de. Wir geben sie freiwillig ab.
+	</p>
+
+	<h2>Woran wir uns halten</h2>
+	<p>Maßstab sind die Web Content Accessibility Guidelines (WCAG) 2.2, Stufe AA. Das heißt zum Beispiel:</p>
+	<ul>
+		<li>Alles lässt sich mit der Tastatur bedienen, und alle Inhalte sind auch ohne JavaScript lesbar.</li>
+		<li>Zu jeder Grafik im Offenen Haushalt stehen dieselben Zahlen auch als Text oder Tabelle auf der Seite.</li>
+		<li>Farbe ist nie das einzige Merkmal, und Schrift hebt sich in heller und dunkler Ansicht deutlich ab.</li>
+		<li>Fachbegriffe werden in einem Glossar in einfachen Sätzen erklärt.</li>
+	</ul>
+
+	<h2>Was geprüft ist – und was nicht</h2>
+	<p>
+		Wir prüfen beide Seiten automatisch im Browser, in heller und dunkler Ansicht und in Breiten vom Telefon bis zum
+		großen Bildschirm. Automatische Prüfungen finden nur einen Teil der Hürden. Eine Prüfung durch Menschen, die täglich
+		mit einem Screenreader oder anderen Hilfsmitteln arbeiten, steht noch aus.
+	</p>
+
+	<h2>Bekannte Grenzen</h2>
+	<ul>
+		<li>
+			Die verlinkten Originaldokumente sind PDF-Dateien der Gemeinde. Auf ihre Zugänglichkeit haben wir keinen Einfluss;
+			die Zahlen daraus stehen bei uns als Text.
+		</li>
+		<li>Große Tabellen lassen sich auf schmalen Bildschirmen teils nur seitlich scrollend lesen.</li>
+		<li>Leichte Sprache und Gebärdensprache bieten wir bisher nicht an.</li>
+	</ul>
+
+	<h2>Hürde gefunden?</h2>
+	<p>
+		Schreiben Sie uns, was nicht funktioniert und womit Sie die Seite nutzen:
+		<a href={`mailto:${site.email}`}>{site.email}</a>. Wenn Sie eine Zahl oder einen Text in anderer Form brauchen,
+		schicken wir sie Ihnen gern zu.
+	</p>
+
+	<p>Stand: Dezember 2026</p>
+</Layout>

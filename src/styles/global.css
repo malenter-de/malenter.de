@@ -237,6 +237,19 @@ code,
 	line-height: 1.68;
 }
 
+.prose-page ul {
+	padding-left: 1.25rem;
+	list-style: disc;
+}
+
+.prose-page li + li {
+	margin-top: 0.35rem;
+}
+
+.prose-page :is(p, ul) + :is(p, ul) {
+	margin-top: 0.85rem;
+}
+
 .prose-page a {
 	color: var(--blue);
 	text-underline-offset: 0.2em;

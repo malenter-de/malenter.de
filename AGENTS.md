@@ -99,9 +99,9 @@ Everything behind it lives in `~/code/apps/malenter_platform`
 (github.com/malenter-de/malenter_platform), a monorepo from `copier_repo`: the project's vision, roadmap, architecture
 and ideas, the data platform, and one package per application (the
 budget, the council meetings, the calendar, elections, environment).
-Each application runs under a subdomain of its own,
-`haushalt.malenter.de` and so on, on sapling at Hetzner (zone in
-`~/code/infra/hetzner_cloud`). An idea for a new part goes there, not
+Each application runs under a subdomain of its own: a static one, as
+`haushalt.malenter.de`, on the webspace at All-Inkl, one with a server on
+sapling at Hetzner (zone in `~/code/infra/hetzner_cloud`). An idea for a new part goes there, not
 here. **Why:** this site's template owns the root of its repository and
 deploys to All-Inkl, so it cannot share a repository with the platform
 (the platform's `ARCHITECTURE.md`, "Repository layout").
@@ -109,13 +109,22 @@ deploys to All-Inkl, so it cannot share a repository with the platform
 - **An application that processes personal data has a privacy statement
   of its own**, served on its subdomain and covering what it collects,
   why, on which legal basis and for how long. The landing page's
-  statement covers `malenter.de` only and points to them.
+  statement covers `malenter.de` and the static applications that process
+  nothing more than it does, today `haushalt.malenter.de`; what such an
+  application stores in the browser is named there (its `localStorage`
+  keys), and changes there first.
   **Why:** each application collects something different (a vote, a
   signature, a subscription), and one shared statement would have to
   change with every application and still describe none exactly
   (Kyell, 2026-12-16).
-- The legal notice may be shared: every application links to the one in
-  this site's footer, or repeats it.
+- The legal notice and the accessibility statement are shared: `/impressum/`
+  and `/barrierefreiheit/` (English `/en/legal-notice/`,
+  `/en/accessibility/`) cover every static application, and each links to
+  them. **These four addresses and the two of the privacy statement never
+  change**: other sites point at them.
+- **"Nicht kommerziell", never "gemeinnützig"** ("non-commercial", not
+  "non-profit"). **Why:** "gemeinnützig" is a status the tax office grants to
+  a body; a private project that claims it misleads (2026-12-22).
 
 ## The look, and what it must not become
 
@@ -139,7 +148,7 @@ the municipality, a party, a tourist office or a start-up.
   asterisk, colon or generic masculine. Legal terms keep their legal form
   (Bürgerentscheid).
 - **Independent and non-partisan in tone**: the page names no party and
-  blames no one. A non-profit body loses that status by taking sides.
+  blames no one. A project that takes sides loses the trust it lives on.
   Nothing on it may read as criticism of the administration or the
   council, as advocacy for a political demand or as stirring opinion: it
   says what the municipality already publishes, and adds to it (Kyell,
@@ -159,7 +168,8 @@ processes nothing more than this one.
 
 The landing page presents the open budget and the ideas behind it. The legal notice is a block in
 the footer (`src/layouts/Layout.astro`, facts in `src/data/site.ts`), by
-Kyell's decision (2026-12-16). The project is free and open source: the
+Kyell's decision (2026-12-16), and a page with the same facts since
+2026-12-22, so that the open budget has an address to link to. The project is free and open source: the
 repository is public on GitHub, contributions come through it, the code
 is MIT (`LICENSE`), as across the whole project, texts and data are
 CC BY 4.0 (`LICENSE-CC-BY-4.0`), and the photos are Kyell's, under

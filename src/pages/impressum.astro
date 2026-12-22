@@ -1,0 +1,36 @@
+---
+// German: the legal notice as a page. The facts are src/data/site.ts, the same
+// the footer shows; its English version is src/pages/en/legal-notice.astro.
+import { site } from "../data/site";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+	locale="de"
+	page="imprint"
+	title="Impressum"
+	description="Impressum von malenter.de und haushalt.malenter.de: verantwortliche Person, Anschrift und Kontakt."
+>
+	<h1>Impressum</h1>
+
+	<p>Dieses Impressum gilt für malenter.de und für den Offenen Haushalt unter haushalt.malenter.de.</p>
+
+	<h2>Angaben nach § 5 DDG</h2>
+	<p>
+		{site.owner}<br>
+		{site.street}<br>
+		{site.zip} {site.city}
+	</p>
+
+	<h2>Kontakt</h2>
+	<p>E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+
+	<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+	<p>{site.owner}, Anschrift wie oben</p>
+
+	<h2>Kein Angebot der Gemeinde</h2>
+	<p>
+		Malenter ist ein unabhängiges, nicht kommerzielles Projekt und keine Seite der Gemeinde Malente. Verbindlich sind
+		allein die Originaldokumente der Gemeinde, auf die der Offene Haushalt jeweils verweist.
+	</p>
+</Layout>

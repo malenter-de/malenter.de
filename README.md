@@ -3,12 +3,14 @@
 Open information for Malente and its villages: the municipal budget,
 council meetings, the local calendar, voices from local politics and
 open environmental data from the region, each explained in context. An
-independent, non-profit, free and open-source project; this repository
+independent, non-commercial, free and open-source project; this repository
 holds the website, in German and English. A static site built with
 [Astro](https://astro.build); the build output in `dist/` is plain HTML,
 CSS and images for any webspace.
 
-Today it is a one-page preview of what is coming.
+It presents the first application, the open budget at
+[haushalt.malenter.de](https://haushalt.malenter.de), and the ideas behind it,
+and holds the legal notice, the privacy and the accessibility statement of both.
 
 ## Contributing
 

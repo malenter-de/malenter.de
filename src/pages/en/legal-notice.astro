@@ -1,0 +1,36 @@
+---
+// English: the legal notice as a page. The facts are src/data/site.ts, the same
+// the footer shows; its German version is src/pages/impressum.astro.
+import { site } from "../../data/site";
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout
+	locale="en"
+	page="imprint"
+	title="Legal notice"
+	description="Legal notice of malenter.de and haushalt.malenter.de: the person responsible, address and contact."
+>
+	<h1>Legal notice</h1>
+
+	<p>This legal notice covers malenter.de and the open budget at haushalt.malenter.de.</p>
+
+	<h2>Information under Section 5 DDG</h2>
+	<p>
+		{site.owner}<br>
+		{site.street}<br>
+		{site.zip} {site.city}, Germany
+	</p>
+
+	<h2>Contact</h2>
+	<p>E-mail: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+
+	<h2>Responsible for the content under Section 18(2) MStV</h2>
+	<p>{site.owner}, address as above</p>
+
+	<h2>Not a service of the municipality</h2>
+	<p>
+		Malenter is an independent, non-commercial project and not a website of the municipality of Malente. Only the
+		municipality's original documents, which the open budget points to throughout, are authoritative.
+	</p>
+</Layout>

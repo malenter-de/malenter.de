@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-profit open-source project for Malente: the municipality's open budget is online as the first part, as a prototype. Further ideas – council meetings, local dates, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
+			"An independent, non-commercial open-source project for Malente: the municipality's open budget is online as the first part, as a prototype. Further ideas – council meetings, local dates, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -38,11 +38,11 @@ export const en: Copy = {
 		label: "Online now",
 		status: "Prototype",
 		statement: "The first part is online: the open budget.",
-		text: "On haushalt.malenter.de you can look at the municipality's income and spending across the budget years: as charts, with explanations and a glossary that explains each technical term in a sentence. Every figure is also available as open data, to download and through a documented API.",
+		text: "On haushalt.malenter.de you can look at the municipality's income and spending across the budget years, planned and actual: as charts, with explanations and a glossary that explains each technical term in a sentence. Every figure is also available as open data, to download and through a documented API.",
 		cta: "Open haushalt.malenter.de",
 		disclaimer: {
 			title: "Please note: still a prototype",
-			text: "The figures are read and checked automatically from the budget plans the municipality publishes. We can make mistakes in doing so: individual values may be wrong or incomplete. Only the municipality's budget plans are authoritative, and the portal points to them throughout.",
+			text: "The figures are read and checked automatically from the budget plans, supplementary budgets and annual accounts the municipality publishes. We can make mistakes in doing so: individual values may be wrong or incomplete. Only these documents of the municipality are authoritative, and the portal points to them throughout.",
 		},
 		feedback: {
 			title: "Found a mistake? We are glad to hear from you.",
@@ -124,7 +124,7 @@ export const en: Copy = {
 			},
 			{
 				title: "Independent and non-partisan",
-				text: "Not a service of the municipality or of any party, but a non-profit project by people from Malente for people from Malente. We do not judge decisions and give no political recommendations: we prepare what is public, so that everyone can form their own view.",
+				text: "Not a service of the municipality or of any party, but a non-commercial project by people from Malente for people from Malente. We do not judge decisions and give no political recommendations: we prepare what is public, so that everyone can form their own view.",
 			},
 		],
 		contribute: {
@@ -174,11 +174,13 @@ export const en: Copy = {
 		],
 	},
 	footer: {
-		note: "Malenter is an independent, non-profit open-source project in the making. It is not a service of the municipality of Malente.",
+		note: "Malenter is an independent, non-commercial open-source project in the making. It is not a service of the municipality of Malente.",
 		status: "As of December 2026 · the open budget is online, further parts are ideas",
 		imprint: "Legal notice",
 		responsible: "Responsible",
 		privacy: "Privacy",
+		accessibility: "Accessibility",
+		imprintPage: "Legal notice as a page",
 		email: "E-mail",
 		license: "Code: MIT · texts and data: CC BY 4.0",
 		budget: "Open budget: haushalt.malenter.de (prototype)",

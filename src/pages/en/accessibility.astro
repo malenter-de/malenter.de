@@ -1,0 +1,57 @@
+---
+// English: the accessibility statement for the landing page and the open budget.
+// Voluntary: neither site falls under a legal duty to publish one. It says
+// what was checked and what was not; a new check or a new gap changes it.
+// The German version is src/pages/barrierefreiheit.astro.
+import { site } from "../../data/site";
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout
+	locale="en"
+	page="accessibility"
+	title="Accessibility"
+	description="How accessible malenter.de and haushalt.malenter.de are, what is still missing, and where to report a barrier."
+>
+	<h1>Accessibility</h1>
+
+	<p>
+		Malenter is meant to be usable by everyone. This statement covers malenter.de and the open budget at
+		haushalt.malenter.de. We publish it voluntarily.
+	</p>
+
+	<h2>What we aim for</h2>
+	<p>Our yardstick is the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. For example:</p>
+	<ul>
+		<li>Everything can be used with the keyboard, and all content can be read without JavaScript.</li>
+		<li>The figures of every chart in the open budget are also on the page as text or a table.</li>
+		<li>Colour is never the only cue, and text stands out clearly in the light and the dark view.</li>
+		<li>A glossary explains technical terms in simple sentences.</li>
+	</ul>
+
+	<h2>What has been checked – and what has not</h2>
+	<p>
+		We check both sites automatically in a browser, in the light and the dark view and at widths from a phone to a large
+		screen. Automatic checks find only some of the barriers. A review by people who use a screen reader or other
+		assistive technology every day is still to come.
+	</p>
+
+	<h2>Known limits</h2>
+	<ul>
+		<li>
+			The linked original documents are PDF files of the municipality. We have no influence on how accessible they are;
+			the figures from them are on our pages as text.
+		</li>
+		<li>On narrow screens some large tables can only be read by scrolling sideways.</li>
+		<li>We do not offer easy-to-read German or sign language yet.</li>
+	</ul>
+
+	<h2>Found a barrier?</h2>
+	<p>
+		Tell us what does not work and what you use the site with:
+		<a href={`mailto:${site.email}`}>{site.email}</a>. If you need a figure or a text in another form, we are glad to
+		send it to you.
+	</p>
+
+	<p>As of December 2026</p>
+</Layout>

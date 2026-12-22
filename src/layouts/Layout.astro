@@ -98,7 +98,9 @@ const menu = [t.sections.live, t.sections.idea, t.sections.plans, t.sections.pri
 					<h2 id="imprint">{t.footer.imprint}</h2>
 					<p>{t.footer.responsible}: {site.owner}, {site.street}, {site.zip} {site.city}</p>
 					<p>{t.footer.email}: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+					<p><a href={routes.imprint[locale]}>{t.footer.imprintPage}</a></p>
 					<p><a href={routes.privacy[locale]}>{t.footer.privacy}</a></p>
+					<p><a href={routes.accessibility[locale]}>{t.footer.accessibility}</a></p>
 					<p><a href={site.budget[locale]}>{t.footer.budget}</a></p>
 					<p><a href={site.github}>{t.footer.source}</a></p>
 					<p>{t.footer.license}</p>

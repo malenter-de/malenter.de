@@ -58,12 +58,20 @@ import Layout from "../../layouts/Layout.astro";
 		site's own server only; no connection to any other provider is made when you visit.
 	</p>
 
-	<h2>5. Light and dark mode</h2>
+	<h2>5. Remembered settings</h2>
 	<p>
-		If you switch between the light and dark view with the button at the top of the page, your browser stores this
-		choice locally in <code>localStorage</code> under the key <code>theme</code>. It never leaves your device and is not
-		sent to us. It is strictly necessary for the display you asked for (Section 25(2) no. 2 TDDDG). You can delete it at
-		any time in your browser's settings.
+		If you switch the way something is shown, your browser remembers that choice in its local storage (<code
+			>localStorage</code
+		>), separately for each of the two addresses:
+	</p>
+	<ul>
+		<li><code>theme</code> – light or dark view (malenter.de and haushalt.malenter.de)</li>
+		<li><code>picture</code> – ring or bars as the form of the chart (haushalt.malenter.de only)</li>
+	</ul>
+	<p>
+		Nothing is stored unless you switch. The values never leave your device and are not sent to us. They are strictly
+		necessary for the display you asked for (Section 25(2) no. 2 TDDDG). They stay until you delete them in your
+		browser's settings.
 	</p>
 
 	<h2>6. Links to GitHub</h2>
