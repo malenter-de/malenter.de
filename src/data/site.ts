@@ -10,8 +10,9 @@ export const site = {
 	// The first application of the platform, live as a prototype since
 	// 2026-12-17; its code, and where mistakes in its figures are reported
 	budget: { de: "https://haushalt.malenter.de/", en: "https://haushalt.malenter.de/en/" },
-	// Live as prototypes since 2026-12-26
+	// Live as a prototype since 2026-12-26
 	elections: { de: "https://wahlen.malenter.de/", en: "https://wahlen.malenter.de/en/" },
+	// Not online yet; reverting the commit that wrote this line presents it
 	calendar: { de: "https://kalender.malenter.de/", en: "https://kalender.malenter.de/en/" },
 	platformGithub: "https://github.com/malenter-de/malenter_platform",
 	// The person responsible under § 5 DDG and § 18 MStV (the legal notice)

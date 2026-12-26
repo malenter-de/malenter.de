@@ -159,9 +159,9 @@ the municipality, a party, a tourist office or a start-up.
 **Launched on 2026-12-18 (Kyell):** every page may be indexed, by search
 engines and AI agents alike; `robots.txt` is the core's, and nothing sends
 `noindex` or `X-Robots-Tag`. The open budget at `haushalt.malenter.de` is
-the first application and went public the same day; `wahlen.malenter.de` and
-`kalender.malenter.de` followed on 2026-12-26 (Kyell). All three are
-prototypes: the landing page links them first, says their figures and dates
+the first application and went public the same day; `wahlen.malenter.de`
+followed on 2026-12-26 (Kyell); `kalender.malenter.de` is announced and not
+online yet. All are prototypes: the landing page links them first, says their figures and dates
 may be wrong, and asks for corrections (mail, or an issue in
 `malenter_platform`). Every other part is labelled an idea on the roadmap
 until it is online. The legal notice, the privacy and the accessibility

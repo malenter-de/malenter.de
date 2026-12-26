@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, nicht kommerzielles Open-Source-Projekt für Malente: Der Offene Haushalt, die Wahlergebnisse und ein Kalender sind online, als Prototypen. Weitere Ideen – Ratssitzungen, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, nicht kommerzielles Open-Source-Projekt für Malente: Der Offene Haushalt und die Wahlergebnisse sind online, als Prototypen; ein Kalender folgt in Kürze. Weitere Ideen – Ratssitzungen, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -24,11 +24,11 @@ export const de = {
 		cooperation: { id: "zusammenarbeit", label: "Zusammenarbeit" },
 	},
 	hero: {
-		status: "Drei Teile online",
+		status: "Zwei Teile online",
 		eyebrow: "Bad Malente-Gremsmühlen und die Dörfer ringsum",
 		titleLead: "Was in Malente passiert –",
 		titleAccent: "offen und verständlich.",
-		lede: "Malenter bereitet auf, was die Gemeinde und andere Stellen veröffentlichen, und bündelt es an einem Ort. Haushalt, Wahlergebnisse und Termine sind schon online; Ratssitzungen und Daten über unsere Seen und unsere Umwelt sind als Ideen geplant. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
+		lede: "Malenter bereitet auf, was die Gemeinde und andere Stellen veröffentlichen, und bündelt es an einem Ort. Haushalt und Wahlergebnisse sind schon online, ein Kalender folgt in Kürze; Ratssitzungen und Daten über unsere Seen und unsere Umwelt sind als Ideen geplant. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
 		cta: "Das ist schon online",
 		ctaPlans: "Ideen auf der Roadmap",
 		imageAlt: "Luftbild im Frühling: Seen, Wälder, Felder und Dörfer rund um Malente unter blauem Himmel",
@@ -36,8 +36,9 @@ export const de = {
 	live: {
 		label: "Jetzt online",
 		status: "Prototyp",
-		statement: "Drei Teile sind online.",
-		text: "Haushalt, Wahlen und Termine: jeder Teil hat eine eigene Adresse und nennt zu allem, was er zeigt, die Quelle. Alle drei sind Prototypen, die weiter wachsen.",
+		soon: "In Kürze",
+		statement: "Haushalt und Wahlen sind online.",
+		text: "Jeder Teil hat eine eigene Adresse und nennt zu allem, was er zeigt, die Quelle. Beide sind Prototypen, die weiter wachsen. Der Kalender kommt als Nächstes.",
 		// An id is the jump target the portals link to ("/#wahlen"): never rename one alone.
 		budget: {
 			id: "haushalt",
@@ -57,16 +58,16 @@ export const de = {
 			id: "kalender",
 			label: "Kalender",
 			title: "Malenter Kalender",
-			text: "Öffentliche Termine aus der Gemeinde und den Dörfern an einem Ort: Veranstaltungen, Vereine, Gottesdienste und Sitzungen. Als Liste oder Monat, nach Ortsteil und Art gefiltert, jeder Termin mit seiner Quelle.",
+			text: "Öffentliche Termine aus der Gemeinde und den Dörfern an einem Ort: Veranstaltungen, Vereine und Gottesdienste, später auch Sitzungen. Als Liste oder Monat, nach Ortsteil und Art gefiltert, jeder Termin mit seiner Quelle.",
 			cta: "kalender.malenter.de öffnen",
 		},
 		disclaimer: {
 			title: "Bitte beachten: noch Prototypen",
-			text: "Zahlen und Termine werden automatisch aus öffentlichen Quellen gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Angaben können falsch, veraltet oder unvollständig sein. Verbindlich sind allein die amtlichen Dokumente und bei Terminen die Veranstalter, auf die wir jeweils verweisen.",
+			text: "Die Zahlen werden automatisch aus öffentlichen Quellen gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Angaben können falsch oder unvollständig sein. Verbindlich sind allein die amtlichen Dokumente, auf die wir jeweils verweisen.",
 		},
 		feedback: {
 			title: "Fehler gefunden? Wir freuen uns über Rückmeldung.",
-			text: "Ihnen ist ein falscher Wert oder Termin aufgefallen, eine Erklärung ist unklar, oder Sie haben eine Idee, was wir noch zeigen sollten? Schreiben Sie uns. Jeder Hinweis, jede Korrektur und jede Anregung macht Malenter besser.",
+			text: "Ihnen ist ein falscher Wert aufgefallen, eine Erklärung ist unklar, oder Sie haben eine Idee, was wir noch zeigen sollten? Schreiben Sie uns. Jeder Hinweis, jede Korrektur und jede Anregung macht Malenter besser.",
 			mail: "Rückmeldung per E-Mail",
 			mailSubject: "Rückmeldung zu Malenter",
 			issue: "Fehler auf GitHub melden",
@@ -159,7 +160,7 @@ export const de = {
 		items: [
 			{
 				term: "Websites",
-				text: "Diese Seite, der Offene Haushalt, die Wahlen und der Kalender sind statische Seiten, gebaut mit Astro und gehostet bei ALL-INKL.COM in Deutschland.",
+				text: "Diese Seite, der Offene Haushalt und die Wahlen sind statische Seiten, gebaut mit Astro und gehostet bei ALL-INKL.COM in Deutschland.",
 			},
 			{
 				term: "Domain und DNS",
@@ -185,7 +186,7 @@ export const de = {
 	},
 	footer: {
 		note: "Malenter ist ein unabhängiges, nicht kommerzielles Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",
-		status: "Stand: Dezember 2026 · Haushalt, Wahlen und Kalender sind online, weitere Teile sind Ideen",
+		status: "Stand: Dezember 2026 · Haushalt und Wahlen sind online, der Kalender folgt, weitere Teile sind Ideen",
 		imprint: "Impressum",
 		responsible: "Verantwortlich",
 		privacy: "Datenschutz",
@@ -195,7 +196,7 @@ export const de = {
 		license: "Code: MIT · Texte und Daten: CC BY 4.0",
 		budget: "Offener Haushalt: haushalt.malenter.de (Prototyp)",
 		elections: "Wahlen: wahlen.malenter.de (Prototyp)",
-		calendar: "Kalender: kalender.malenter.de (Prototyp)",
+		calendar: "Kalender: kalender.malenter.de (in Kürze)",
 		source: "Quellcode auf GitHub",
 	},
 };

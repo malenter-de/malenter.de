@@ -14,9 +14,9 @@ export const GET: APIRoute = ({ site: origin }) => {
 	const parts = [
 		{ ...t.live.budget, url: site.budget.en },
 		{ ...t.live.elections, url: site.elections.en },
-		{ ...t.live.calendar, url: site.calendar.en },
 	]
 		.map((part) => `- ${part.title}: ${part.text} ${part.url}`)
+		.concat(`- ${t.live.soon}: ${t.live.calendar.title}. ${t.live.calendar.text}`)
 		.join("\n");
 
 	const text = `# ${site.name} – ${t.tagline}

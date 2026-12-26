@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-commercial open-source project for Malente: the open budget, election results and a calendar are online as prototypes. Further ideas – council meetings, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
+			"An independent, non-commercial open-source project for Malente: the open budget and election results are online as prototypes; a calendar follows shortly. Further ideas – council meetings, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -25,11 +25,11 @@ export const en: Copy = {
 		cooperation: { id: "cooperation", label: "Cooperation" },
 	},
 	hero: {
-		status: "Three parts online",
+		status: "Two parts online",
 		eyebrow: "Bad Malente-Gremsmühlen and the villages around it",
 		titleLead: "What happens in Malente –",
 		titleAccent: "open and easy to follow.",
-		lede: "Malenter prepares what the municipality and other bodies publish and brings it together in one place. The budget, election results and local dates are online already; council meetings and data about our lakes and our environment are planned as ideas. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
+		lede: "Malenter prepares what the municipality and other bodies publish and brings it together in one place. The budget and election results are online already and a calendar follows shortly; council meetings and data about our lakes and our environment are planned as ideas. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
 		cta: "What is online already",
 		ctaPlans: "Ideas on the roadmap",
 		imageAlt: "Aerial view in spring: lakes, woods, fields and villages around Malente under a blue sky",
@@ -37,8 +37,9 @@ export const en: Copy = {
 	live: {
 		label: "Online now",
 		status: "Prototype",
-		statement: "Three parts are online.",
-		text: "Budget, elections and dates: each part has an address of its own and names the source of everything it shows. All three are prototypes that keep growing.",
+		soon: "Coming soon",
+		statement: "Budget and elections are online.",
+		text: "Each part has an address of its own and names the source of everything it shows. Both are prototypes that keep growing. The calendar comes next.",
 		budget: {
 			id: "budget",
 			label: "Budget",
@@ -57,16 +58,16 @@ export const en: Copy = {
 			id: "calendar",
 			label: "Calendar",
 			title: "Malenter calendar",
-			text: "Public dates from the municipality and its villages in one place: events, clubs, church services and council meetings. As a list or a month, filtered by village and kind, every date with its source.",
+			text: "Public dates from the municipality and its villages in one place: events, clubs and church services, later council meetings too. As a list or a month, filtered by village and kind, every date with its source.",
 			cta: "Open kalender.malenter.de",
 		},
 		disclaimer: {
 			title: "Please note: still prototypes",
-			text: "Figures and dates are read and checked automatically from public sources. We can make mistakes in doing so: individual details may be wrong, out of date or incomplete. Only the official documents, and for dates the organisers, are authoritative; we point to them throughout.",
+			text: "The figures are read and checked automatically from public sources. We can make mistakes in doing so: individual details may be wrong or incomplete. Only the official documents are authoritative; we point to them throughout.",
 		},
 		feedback: {
 			title: "Found a mistake? We are glad to hear from you.",
-			text: "Noticed a wrong value or date, found an explanation unclear, or have an idea for what we should show next? Write to us. Every hint, correction and suggestion makes Malenter better.",
+			text: "Noticed a wrong value, found an explanation unclear, or have an idea for what we should show next? Write to us. Every hint, correction and suggestion makes Malenter better.",
 			mail: "Feedback by e-mail",
 			mailSubject: "Feedback on Malenter",
 			issue: "Report a mistake on GitHub",
@@ -159,7 +160,7 @@ export const en: Copy = {
 		items: [
 			{
 				term: "Websites",
-				text: "This site, the open budget, the elections and the calendar are static pages built with Astro and hosted by ALL-INKL.COM in Germany.",
+				text: "This site, the open budget and the elections are static pages built with Astro and hosted by ALL-INKL.COM in Germany.",
 			},
 			{
 				term: "Domain and DNS",
@@ -185,7 +186,7 @@ export const en: Copy = {
 	},
 	footer: {
 		note: "Malenter is an independent, non-commercial open-source project in the making. It is not a service of the municipality of Malente.",
-		status: "As of December 2026 · budget, elections and calendar are online, further parts are ideas",
+		status: "As of December 2026 · budget and elections are online, the calendar follows, further parts are ideas",
 		imprint: "Legal notice",
 		responsible: "Responsible",
 		privacy: "Privacy",
@@ -195,7 +196,7 @@ export const en: Copy = {
 		license: "Code: MIT · texts and data: CC BY 4.0",
 		budget: "Open budget: haushalt.malenter.de (prototype)",
 		elections: "Elections: wahlen.malenter.de (prototype)",
-		calendar: "Calendar: kalender.malenter.de (prototype)",
+		calendar: "Calendar: kalender.malenter.de (coming soon)",
 		source: "Source code on GitHub",
 	},
 };
