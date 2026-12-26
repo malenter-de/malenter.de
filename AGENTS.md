@@ -159,14 +159,20 @@ the municipality, a party, a tourist office or a start-up.
 **Launched on 2026-12-18 (Kyell):** every page may be indexed, by search
 engines and AI agents alike; `robots.txt` is the core's, and nothing sends
 `noindex` or `X-Robots-Tag`. The open budget at `haushalt.malenter.de` is
-the first application and went public the same day, still a prototype: the
-landing page links it first, says its figures may be wrong, and asks for
-corrections (mail, or an issue in `malenter_platform`). Every other part is
-labelled an idea on the roadmap until it is online. The privacy statement
-covers `haushalt.malenter.de` too, as long as it is a static site that
+the first application and went public the same day; `wahlen.malenter.de` and
+`kalender.malenter.de` followed on 2026-12-26 (Kyell). All three are
+prototypes: the landing page links them first, says their figures and dates
+may be wrong, and asks for corrections (mail, or an issue in
+`malenter_platform`). Every other part is labelled an idea on the roadmap
+until it is online. The legal notice, the privacy and the accessibility
+statement cover the three portals too, as long as each is a static site that
 processes nothing more than this one.
 
-The landing page presents the open budget and the ideas behind it. The legal notice is a block in
+The portals link to their card here (`/#haushalt`, `/#wahlen`, `/#kalender`,
+in English `/en/#budget`, `/en/#elections`, `/en/#calendar`), so these ids in
+`src/copy/` stay as they are.
+
+The landing page presents the three portals and the ideas behind them. The legal notice is a block in
 the footer (`src/layouts/Layout.astro`, facts in `src/data/site.ts`), by
 Kyell's decision (2026-12-16), and a page with the same facts since
 2026-12-22, so that the open budget has an address to link to. The project is free and open source: the

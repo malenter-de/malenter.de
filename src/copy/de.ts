@@ -6,7 +6,7 @@ export const de = {
 	meta: {
 		title: "Malenter – offene Informationen für Malente und seine Dörfer",
 		description:
-			"Ein unabhängiges, nicht kommerzielles Open-Source-Projekt für Malente: Der Offene Haushalt der Gemeinde ist als erster Teil online, als Prototyp. Weitere Ideen – Ratssitzungen, Termine, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
+			"Ein unabhängiges, nicht kommerzielles Open-Source-Projekt für Malente: Der Offene Haushalt, die Wahlergebnisse und ein Kalender sind online, als Prototypen. Weitere Ideen – Ratssitzungen, Beteiligung und Umweltdaten – stehen auf der Roadmap. Kostenlos und verständlich erklärt.",
 	},
 	ui: {
 		skip: "Zum Inhalt springen",
@@ -17,37 +17,58 @@ export const de = {
 	tagline: "Offene Informationen für Malente",
 	// The start page's sections. An id is the jump target in the address ("/#idee").
 	sections: {
-		live: { id: "haushalt", label: "Haushalt" },
+		live: { id: "online", label: "Jetzt online" },
 		idea: { id: "idee", label: "Die Idee" },
 		plans: { id: "ideen", label: "Roadmap" },
 		principles: { id: "grundsaetze", label: "Grundsätze" },
 		cooperation: { id: "zusammenarbeit", label: "Zusammenarbeit" },
 	},
 	hero: {
-		status: "Erster Teil online",
+		status: "Drei Teile online",
 		eyebrow: "Bad Malente-Gremsmühlen und die Dörfer ringsum",
 		titleLead: "Was in Malente passiert –",
 		titleAccent: "offen und verständlich.",
-		lede: "Malenter bereitet auf, was die Gemeinde und andere Stellen veröffentlichen, und bündelt es an einem Ort. Den Anfang macht der Haushalt der Gemeinde; Ratssitzungen, Termine und Daten über unsere Seen und unsere Umwelt sind als Ideen geplant. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
-		cta: "Zum Offenen Haushalt",
+		lede: "Malenter bereitet auf, was die Gemeinde und andere Stellen veröffentlichen, und bündelt es an einem Ort. Haushalt, Wahlergebnisse und Termine sind schon online; Ratssitzungen und Daten über unsere Seen und unsere Umwelt sind als Ideen geplant. Kostenlos, ohne Abo und ohne Social-Media-Konto, als offenes Projekt, an dem alle mitwirken können.",
+		cta: "Das ist schon online",
 		ctaPlans: "Ideen auf der Roadmap",
 		imageAlt: "Luftbild im Frühling: Seen, Wälder, Felder und Dörfer rund um Malente unter blauem Himmel",
 	},
 	live: {
 		label: "Jetzt online",
 		status: "Prototyp",
-		statement: "Der erste Teil ist online: der Offene Haushalt.",
-		text: "Auf haushalt.malenter.de lassen sich Einnahmen und Ausgaben der Gemeinde über die Haushaltsjahre hinweg ansehen, geplant und tatsächlich: als Grafik, mit Erläuterungen und einem Glossar, das die Fachbegriffe in einem Satz erklärt. Alle Zahlen gibt es auch als offene Daten zum Herunterladen und über eine dokumentierte Schnittstelle (API).",
-		cta: "haushalt.malenter.de öffnen",
+		statement: "Drei Teile sind online.",
+		text: "Haushalt, Wahlen und Termine: jeder Teil hat eine eigene Adresse und nennt zu allem, was er zeigt, die Quelle. Alle drei sind Prototypen, die weiter wachsen.",
+		// An id is the jump target the portals link to ("/#wahlen"): never rename one alone.
+		budget: {
+			id: "haushalt",
+			label: "Haushalt",
+			title: "Offener Haushalt",
+			text: "Einnahmen und Ausgaben der Gemeinde über die Haushaltsjahre hinweg, geplant und tatsächlich: als Grafik, mit Erläuterungen und einem Glossar. Alle Zahlen gibt es auch als offene Daten zum Herunterladen und über eine dokumentierte Schnittstelle (API).",
+			cta: "haushalt.malenter.de öffnen",
+		},
+		elections: {
+			id: "wahlen",
+			label: "Wahlen",
+			title: "Wahlen und Ergebnisse",
+			text: "Wie Malente seit 2002 gewählt hat: Gemeinde, Kreis, Land, Bund und Europa, vielfach bis zum Wahlbezirk und für die Dörfer im Verlauf der Jahre. Dazu die Gemeindevertretung, die nächsten Wahltermine und Abstimmungen. Was noch fehlt, steht dabei.",
+			cta: "wahlen.malenter.de öffnen",
+		},
+		calendar: {
+			id: "kalender",
+			label: "Kalender",
+			title: "Malenter Kalender",
+			text: "Öffentliche Termine aus der Gemeinde und den Dörfern an einem Ort: Veranstaltungen, Vereine, Gottesdienste und Sitzungen. Als Liste oder Monat, nach Ortsteil und Art gefiltert, jeder Termin mit seiner Quelle.",
+			cta: "kalender.malenter.de öffnen",
+		},
 		disclaimer: {
-			title: "Bitte beachten: noch ein Prototyp",
-			text: "Die Zahlen werden automatisch aus den veröffentlichten Haushaltsplänen, Nachtragshaushalten und Jahresabschlüssen der Gemeinde gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Werte können falsch oder unvollständig sein. Verbindlich sind allein diese Dokumente der Gemeinde, auf die das Portal jeweils verweist.",
+			title: "Bitte beachten: noch Prototypen",
+			text: "Zahlen und Termine werden automatisch aus öffentlichen Quellen gelesen und geprüft. Dabei können uns Fehler unterlaufen: Einzelne Angaben können falsch, veraltet oder unvollständig sein. Verbindlich sind allein die amtlichen Dokumente und bei Terminen die Veranstalter, auf die wir jeweils verweisen.",
 		},
 		feedback: {
 			title: "Fehler gefunden? Wir freuen uns über Rückmeldung.",
-			text: "Ihnen ist ein falscher Wert aufgefallen, eine Erklärung ist unklar, oder Sie haben eine Idee, was das Portal noch zeigen sollte? Schreiben Sie uns. Jeder Hinweis, jede Korrektur und jede Anregung macht den Offenen Haushalt besser.",
+			text: "Ihnen ist ein falscher Wert oder Termin aufgefallen, eine Erklärung ist unklar, oder Sie haben eine Idee, was wir noch zeigen sollten? Schreiben Sie uns. Jeder Hinweis, jede Korrektur und jede Anregung macht Malenter besser.",
 			mail: "Rückmeldung per E-Mail",
-			mailSubject: "Rückmeldung zum Offenen Haushalt",
+			mailSubject: "Rückmeldung zu Malenter",
 			issue: "Fehler auf GitHub melden",
 		},
 	},
@@ -61,23 +82,13 @@ export const de = {
 	},
 	plans: {
 		statement: "Weitere Ideen auf der Roadmap.",
-		lede: "Malenter wächst Schritt für Schritt. Diese Ideen stehen auf der Roadmap. Noch ist keine davon umgesetzt, und was davon wann und in welcher Form entsteht, ist offen. Ihre Rückmeldungen entscheiden mit.",
+		lede: "Malenter wächst Schritt für Schritt. Diese Ideen stehen als Nächstes auf der Roadmap. Noch ist keine davon umgesetzt, und was davon wann und in welcher Form entsteht, ist offen. Ihre Rückmeldungen entscheiden mit.",
 		planned: "Idee",
 		items: [
-			{
-				label: "Wahlen",
-				title: "Wahlergebnisse",
-				text: "Etwa auf wahlen.malenter.de: die Ergebnisse jeder Wahl seit 2020 für Malente, auf allen Ebenen von der Gemeinde über Kreis und Land bis zu Bund und Europa. Übersichtlich, vergleichbar über die Jahre und als offene Daten mit Schnittstelle (API).",
-			},
 			{
 				label: "Rat",
 				title: "Ratssitzungen und Beschlüsse",
 				text: "Sitzungen von Gemeindevertretung und Ausschüssen leichter zugänglich machen: vorab verständlich erklärt, was auf der Tagesordnung steht, hinterher die Beschlüsse sachlich zusammengefasst, jeweils mit Verweis auf die offiziellen Unterlagen im Ratsinformationssystem.",
-			},
-			{
-				label: "Kalender",
-				title: "Malenter Kalender",
-				text: "Sitzungen, Veranstaltungen und Fristen aus Malente und den Dörfern in einem Kalender. Termine aus öffentlichen Quellen, von einer KI vorgeschlagen und von einem Menschen geprüft, bevor sie erscheinen. Zum Abonnieren auf dem eigenen Telefon: getrennt nach Politik und Rathaus, nach Veranstaltungen und für jedes Dorf.",
 			},
 			{
 				label: "Stimmen",
@@ -148,7 +159,7 @@ export const de = {
 		items: [
 			{
 				term: "Websites",
-				text: "Diese Seite und der Offene Haushalt sind statische Seiten, gebaut mit Astro und gehostet bei ALL-INKL.COM in Deutschland.",
+				text: "Diese Seite, der Offene Haushalt, die Wahlen und der Kalender sind statische Seiten, gebaut mit Astro und gehostet bei ALL-INKL.COM in Deutschland.",
 			},
 			{
 				term: "Domain und DNS",
@@ -174,7 +185,7 @@ export const de = {
 	},
 	footer: {
 		note: "Malenter ist ein unabhängiges, nicht kommerzielles Open-Source-Projekt im Aufbau. Es ist kein Angebot der Gemeinde Malente.",
-		status: "Stand: Dezember 2026 · der Offene Haushalt ist online, weitere Teile sind Ideen",
+		status: "Stand: Dezember 2026 · Haushalt, Wahlen und Kalender sind online, weitere Teile sind Ideen",
 		imprint: "Impressum",
 		responsible: "Verantwortlich",
 		privacy: "Datenschutz",
@@ -183,6 +194,8 @@ export const de = {
 		email: "E-Mail",
 		license: "Code: MIT · Texte und Daten: CC BY 4.0",
 		budget: "Offener Haushalt: haushalt.malenter.de (Prototyp)",
+		elections: "Wahlen: wahlen.malenter.de (Prototyp)",
+		calendar: "Kalender: kalender.malenter.de (Prototyp)",
 		source: "Quellcode auf GitHub",
 	},
 };

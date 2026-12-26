@@ -8,7 +8,7 @@ export const en: Copy = {
 	meta: {
 		title: "Malenter – open information for Malente and its villages",
 		description:
-			"An independent, non-commercial open-source project for Malente: the municipality's open budget is online as the first part, as a prototype. Further ideas – council meetings, local dates, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
+			"An independent, non-commercial open-source project for Malente: the open budget, election results and a calendar are online as prototypes. Further ideas – council meetings, participation and environmental data – are on the roadmap. Free of charge and clearly explained.",
 	},
 	ui: {
 		skip: "Skip to content",
@@ -18,37 +18,57 @@ export const en: Copy = {
 	},
 	tagline: "Open information for Malente",
 	sections: {
-		live: { id: "budget", label: "Budget" },
+		live: { id: "online", label: "Online now" },
 		idea: { id: "idea", label: "The idea" },
 		plans: { id: "ideas", label: "Roadmap" },
 		principles: { id: "principles", label: "Principles" },
 		cooperation: { id: "cooperation", label: "Cooperation" },
 	},
 	hero: {
-		status: "First part online",
+		status: "Three parts online",
 		eyebrow: "Bad Malente-Gremsmühlen and the villages around it",
 		titleLead: "What happens in Malente –",
 		titleAccent: "open and easy to follow.",
-		lede: "Malenter prepares what the municipality and other bodies publish and brings it together in one place. The municipal budget comes first; council meetings, local dates and data about our lakes and our environment are planned as ideas. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
-		cta: "Open budget",
+		lede: "Malenter prepares what the municipality and other bodies publish and brings it together in one place. The budget, election results and local dates are online already; council meetings and data about our lakes and our environment are planned as ideas. Free of charge, with no subscription and no social media account, as an open project anyone can contribute to.",
+		cta: "What is online already",
 		ctaPlans: "Ideas on the roadmap",
 		imageAlt: "Aerial view in spring: lakes, woods, fields and villages around Malente under a blue sky",
 	},
 	live: {
 		label: "Online now",
 		status: "Prototype",
-		statement: "The first part is online: the open budget.",
-		text: "On haushalt.malenter.de you can look at the municipality's income and spending across the budget years, planned and actual: as charts, with explanations and a glossary that explains each technical term in a sentence. Every figure is also available as open data, to download and through a documented API.",
-		cta: "Open haushalt.malenter.de",
+		statement: "Three parts are online.",
+		text: "Budget, elections and dates: each part has an address of its own and names the source of everything it shows. All three are prototypes that keep growing.",
+		budget: {
+			id: "budget",
+			label: "Budget",
+			title: "Open budget",
+			text: "The municipality's income and spending across the budget years, planned and actual: as charts, with explanations and a glossary. Every figure is also available as open data, to download and through a documented API.",
+			cta: "Open haushalt.malenter.de",
+		},
+		elections: {
+			id: "elections",
+			label: "Elections",
+			title: "Elections and results",
+			text: "How Malente has voted since 2002: municipality, district, state, federal and European, often down to the polling district, and for the villages over the years. Along with the municipal council, the next election dates and direct votes. What is still missing is named.",
+			cta: "Open wahlen.malenter.de",
+		},
+		calendar: {
+			id: "calendar",
+			label: "Calendar",
+			title: "Malenter calendar",
+			text: "Public dates from the municipality and its villages in one place: events, clubs, church services and council meetings. As a list or a month, filtered by village and kind, every date with its source.",
+			cta: "Open kalender.malenter.de",
+		},
 		disclaimer: {
-			title: "Please note: still a prototype",
-			text: "The figures are read and checked automatically from the budget plans, supplementary budgets and annual accounts the municipality publishes. We can make mistakes in doing so: individual values may be wrong or incomplete. Only these documents of the municipality are authoritative, and the portal points to them throughout.",
+			title: "Please note: still prototypes",
+			text: "Figures and dates are read and checked automatically from public sources. We can make mistakes in doing so: individual details may be wrong, out of date or incomplete. Only the official documents, and for dates the organisers, are authoritative; we point to them throughout.",
 		},
 		feedback: {
 			title: "Found a mistake? We are glad to hear from you.",
-			text: "Noticed a wrong value, found an explanation unclear, or have an idea for what the portal should show next? Write to us. Every hint, correction and suggestion makes the open budget better.",
+			text: "Noticed a wrong value or date, found an explanation unclear, or have an idea for what we should show next? Write to us. Every hint, correction and suggestion makes Malenter better.",
 			mail: "Feedback by e-mail",
-			mailSubject: "Feedback on the open budget",
+			mailSubject: "Feedback on Malenter",
 			issue: "Report a mistake on GitHub",
 		},
 	},
@@ -62,23 +82,13 @@ export const en: Copy = {
 	},
 	plans: {
 		statement: "More ideas on the roadmap.",
-		lede: "Malenter grows step by step. These ideas are on the roadmap. None of them is built yet, and what comes of them, when and in what form, is open. Your feedback helps decide.",
+		lede: "Malenter grows step by step. These ideas come next on the roadmap. None of them is built yet, and what comes of them, when and in what form, is open. Your feedback helps decide.",
 		planned: "Idea",
 		items: [
-			{
-				label: "Elections",
-				title: "Election results",
-				text: "For instance on wahlen.malenter.de: the results of every election since 2020 for Malente, at every level from the municipality through district and state to federal and European. Clear, comparable over the years and as open data with an API.",
-			},
 			{
 				label: "Council",
 				title: "Council meetings and decisions",
 				text: "Making the meetings of the municipal council and its committees easier to follow: what is on the agenda, explained clearly in advance, and the decisions summarised factually afterwards, each with a link to the official papers in the council information system.",
-			},
-			{
-				label: "Calendar",
-				title: "Malenter calendar",
-				text: "Meetings, events and deadlines from Malente and its villages in one calendar. Dates from public sources, suggested by an AI and checked by a person before they appear. To subscribe to on your phone: separately for politics and the town hall, for events, and for each village.",
 			},
 			{
 				label: "Voices",
@@ -149,7 +159,7 @@ export const en: Copy = {
 		items: [
 			{
 				term: "Websites",
-				text: "This site and the open budget are static pages built with Astro and hosted by ALL-INKL.COM in Germany.",
+				text: "This site, the open budget, the elections and the calendar are static pages built with Astro and hosted by ALL-INKL.COM in Germany.",
 			},
 			{
 				term: "Domain and DNS",
@@ -175,7 +185,7 @@ export const en: Copy = {
 	},
 	footer: {
 		note: "Malenter is an independent, non-commercial open-source project in the making. It is not a service of the municipality of Malente.",
-		status: "As of December 2026 · the open budget is online, further parts are ideas",
+		status: "As of December 2026 · budget, elections and calendar are online, further parts are ideas",
 		imprint: "Legal notice",
 		responsible: "Responsible",
 		privacy: "Privacy",
@@ -184,6 +194,8 @@ export const en: Copy = {
 		email: "E-mail",
 		license: "Code: MIT · texts and data: CC BY 4.0",
 		budget: "Open budget: haushalt.malenter.de (prototype)",
+		elections: "Elections: wahlen.malenter.de (prototype)",
+		calendar: "Calendar: kalender.malenter.de (prototype)",
 		source: "Source code on GitHub",
 	},
 };

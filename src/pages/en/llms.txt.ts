@@ -11,6 +11,13 @@ export const GET: APIRoute = ({ site: origin }) => {
 	const plans = [...t.plans.items, t.plans.participation, t.plans.data]
 		.map((item) => `- ${item.title}: ${item.text}`)
 		.join("\n");
+	const parts = [
+		{ ...t.live.budget, url: site.budget.en },
+		{ ...t.live.elections, url: site.elections.en },
+		{ ...t.live.calendar, url: site.calendar.en },
+	]
+		.map((part) => `- ${part.title}: ${part.text} ${part.url}`)
+		.join("\n");
 
 	const text = `# ${site.name} – ${t.tagline}
 
@@ -22,7 +29,9 @@ ${t.principles.lede} ${site.github}
 
 ## ${t.live.statement} (${t.live.status})
 
-${t.live.text} ${site.budget.en}
+${t.live.text}
+
+${parts}
 
 ${t.live.disclaimer.title}: ${t.live.disclaimer.text}
 

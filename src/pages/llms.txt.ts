@@ -13,6 +13,13 @@ export const GET: APIRoute = ({ site: origin }) => {
 	const plans = [...t.plans.items, t.plans.participation, t.plans.data]
 		.map((item) => `- ${item.title}: ${item.text}`)
 		.join("\n");
+	const parts = [
+		{ ...t.live.budget, url: site.budget.de },
+		{ ...t.live.elections, url: site.elections.de },
+		{ ...t.live.calendar, url: site.calendar.de },
+	]
+		.map((part) => `- ${part.title}: ${part.text} ${part.url}`)
+		.join("\n");
 
 	const text = `# ${site.name} – ${t.tagline}
 
@@ -24,7 +31,9 @@ ${t.principles.lede} ${site.github}
 
 ## ${t.live.statement} (${t.live.status})
 
-${t.live.text} ${site.budget.de}
+${t.live.text}
+
+${parts}
 
 ${t.live.disclaimer.title}: ${t.live.disclaimer.text}
 
