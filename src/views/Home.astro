@@ -20,10 +20,9 @@ const { locale } = Astro.props;
 const t = copy[locale];
 // The parts that are online, each with the jump target its portal links to.
 const parts = [
-	{ ...t.live.budget, status: t.live.status, url: site.budget[locale] },
-	{ ...t.live.elections, status: t.live.status, url: site.elections[locale] },
-	// Not online yet: a card without a button.
-	{ ...t.live.calendar, status: t.live.soon, url: undefined },
+	{ ...t.live.budget, url: site.budget[locale] },
+	{ ...t.live.elections, url: site.elections[locale] },
+	{ ...t.live.calendar, url: site.calendar[locale] },
 ];
 const preview = await getImage({ src: heroLakes, width: 1200, format: "jpg" });
 const previewUrl = new URL(preview.src, Astro.site);
@@ -74,18 +73,16 @@ const previewUrl = new URL(preview.src, Astro.site);
 						<span>{part.label}</span>
 						<span class="status">
 							<span class="dot" aria-hidden="true"></span>
-							{part.status}
+							{t.live.status}
 						</span>
 					</p>
 					<h3 class="display-md">{part.title}</h3>
 					<p>{part.text}</p>
-					{part.url && (
-						<p class="actions part-action">
-							<a class="arbo-btn arbo-btn-primary" href={part.url}>
-								{part.cta}
-							</a>
-						</p>
-					)}
+					<p class="actions part-action">
+						<a class="arbo-btn arbo-btn-primary" href={part.url}>
+							{part.cta}
+						</a>
+					</p>
 				</li>
 			))}
 		</ul>
