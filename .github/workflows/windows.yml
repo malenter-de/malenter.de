@@ -18,7 +18,9 @@ permissions:
 jobs:
   windows:
     runs-on: windows-latest
-    timeout-minutes: 20
+    # A cold build makes every picture variant from scratch: a site with
+    # many photos took over 20 minutes on this runner (2026-12-18).
+    timeout-minutes: 45
     steps:
       # Actions are pinned by commit, the release in the comment: a tag can be
       # moved to other code, a commit cannot. A template release moves them.

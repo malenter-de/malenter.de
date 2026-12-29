@@ -1,0 +1,34 @@
+# Known vulnerabilities in the locked packages (`just audit`), once a week:
+# an advisory appears without a commit, so no push would ever look for it. A
+# red run here belongs to nobody's change and blocks nothing.
+name: audit
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    # Public repositories only. In a private one every run is paid from the
+    # account's included minutes; there Dependabot's alerts, which use none,
+    # watch the same lockfile. A skipped job costs nothing.
+    if: github.repository_visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PNPM_HOME: /opt/pnpm
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: curl -fsSL https://get.pnpm.io/install.sh | ENV="$HOME/.bashrc" SHELL=/bin/bash bash -
+      - run: echo "$PNPM_HOME/bin" >> "$GITHUB_PATH"
+      - run: pnpm audit

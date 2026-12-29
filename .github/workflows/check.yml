@@ -22,7 +22,9 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # A cold build makes every picture variant from scratch: a site with
+    # many photos took over 20 minutes on this runner (2026-12-18).
+    timeout-minutes: 45
     env:
       PNPM_HOME: /opt/pnpm
     steps:
@@ -45,6 +47,19 @@ jobs:
             ${{ steps.store.outputs.path }}
             node_modules/.cache/check-browser
           key: pnpm-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml', 'scripts/check-browser.mjs') }}
+      # check-secrets.mjs skips where gitleaks is missing, so it is installed
+      # here, pinned with its checksum: a newer one brings new rules.
+      - name: Install gitleaks
+        env:
+          GITLEAKS_VERSION: "8.30.1"
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            -o "$RUNNER_TEMP/gitleaks.tar.gz"
+          echo "$GITLEAKS_SHA256  $RUNNER_TEMP/gitleaks.tar.gz" | sha256sum --check --quiet
+          mkdir -p "$HOME/.local/bin"
+          tar -xzf "$RUNNER_TEMP/gitleaks.tar.gz" -C "$HOME/.local/bin" gitleaks
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       # dist/ is what `pnpm check` just built: the browser pass reads it as

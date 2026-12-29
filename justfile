@@ -30,7 +30,7 @@ dev:
 
 alias c := check
 
-# The gate: format and lint, house rules, type check, build, then the checks on what was built (links, headings, weight)
+# The gate: format and lint, house rules, keys and tokens, type check, build, then the checks on what was built (links, headings, weight)
 [group('daily')]
 check:
     pnpm check
@@ -59,6 +59,11 @@ preview:
 [group('daily')]
 draft label="Entwurf" out=".tmp/entwurf.html" look="":
     LOOK="{{ look }}" pnpm draft "{{ label }}" "{{ out }}"
+
+# Has a locked package a known vulnerability? Asks the npm registry; not part of check, since an advisory appears without a commit (audit.yml runs it weekly)
+[group('plumbing')]
+audit:
+    pnpm audit
 
 # What CI runs: the gate, then the browser pass over what the gate built (a static site has no unit tests: the checks read what was built)
 [group('plumbing')]
