@@ -50,7 +50,7 @@ export const de = {
 			id: "wahlen",
 			label: "Wahlen",
 			title: "Wahlen und Ergebnisse",
-			text: "Wie Malente seit 2002 gewählt hat: Gemeinde, Kreis, Land, Bund und Europa, vielfach bis zum Wahlbezirk und für die Dörfer im Verlauf der Jahre. Dazu die Gemeindevertretung, die nächsten Wahltermine und Abstimmungen. Was noch fehlt, steht dabei.",
+			text: "Wie Malente seit den 1970er Jahren gewählt hat: Gemeinde, Kreis, Land, Bund und Europa, vielfach bis zum Wahlbezirk und für die Dörfer im Verlauf der Jahre. Dazu die Gemeindevertretung, die nächsten Wahltermine und Abstimmungen. Was noch fehlt, steht dabei.",
 			cta: "wahlen.malenter.de öffnen",
 		},
 		calendar: {
