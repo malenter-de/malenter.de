@@ -16,6 +16,7 @@ owner with a date. Nothing here judges wording: text is read by people.
 | Code is English; colours and typefaces only in the look files | `check-rules` |
 | Every declared colour pair is readable, light and dark | `check-rules` |
 | No e-mail address stands in the repository or on a page that `package.json` does not approve | `check-rules`, `check-dist` |
+| No key or token stands in a file a commit would carry | `check-secrets` (where gitleaks is installed, and on every push) |
 | Every text exists in every language; every page has its row in the routes table | `astro check`, the build |
 | Links, jump targets, images, `hreflang` and the preview picture arrive; one `h1`; a title and a description of its own; `alt`; `lang`; schema.org data parses | `check-dist` |
 | Nothing is loaded from another origin | `check-dist` |

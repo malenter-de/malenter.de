@@ -20,7 +20,9 @@ permissions:
 jobs:
   debian:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # A cold build makes every picture variant from scratch: a site with
+    # many photos took over 20 minutes on this runner (2026-12-18).
+    timeout-minutes: 45
     container: debian:stable
     env:
       PNPM_HOME: /opt/pnpm
