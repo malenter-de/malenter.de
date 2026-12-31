@@ -50,7 +50,7 @@ export const en: Copy = {
 			id: "elections",
 			label: "Elections",
 			title: "Elections and results",
-			text: "How Malente has voted since 2002: municipality, district, state, federal and European, often down to the polling district, and for the villages over the years. Along with the municipal council, the next election dates and direct votes. What is still missing is named.",
+			text: "How Malente has voted since the 1970s: municipality, district, state, federal and European, often down to the polling district, and for the villages over the years. Along with the municipal council, the next election dates and direct votes. What is still missing is named.",
 			cta: "Open wahlen.malenter.de",
 		},
 		calendar: {
